@@ -99,6 +99,7 @@ function matches(p, f) {
   if (p.width_ft > MAX_WIDTH[f.space]) return false;
   if (f.goals.includes("tidy") && p.tidy < 4) return false;
   if (f.goals.includes("evergreen") && !p.evergreen) return false;
+  if (f.goals.includes("winter") && p.winter_interest.length === 0) return false;
   return true;
 }
 
@@ -176,6 +177,7 @@ function plantCard(p) {
     ["Supports", p.wildlife.length ? p.wildlife.join(", ") : "Habitat and ground cover"],
   ];
   if (p.host_for.length) facts.push(["Host plant for", p.host_for.join(", ")]);
+  if (p.winter_interest.length) facts.push(["Winter interest", p.winter_interest.join(", ")]);
 
   return el(
     "article",
@@ -191,6 +193,7 @@ function plantCard(p) {
       el("li", {}, p.sun.map((s) => SUN_LABELS[s]).join(" / ")),
       el("li", {}, p.moisture.map((m) => MOISTURE_LABELS[m]).join(" / ")),
       p.evergreen ? el("li", {}, "Evergreen") : null,
+      p.winter_interest.length ? el("li", {}, "Winter interest") : null,
       el("li", {}, `Tidiness ${p.tidy}/5`)
     ),
     el(
@@ -331,7 +334,9 @@ async function init() {
   try {
     const response = await fetch("plants.json");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    plants = await response.json();
+    const raw = await response.json();
+    // Older entries without a winter_interest field are treated as having none.
+    plants = raw.map((p) => ({ ...p, winter_interest: p.winter_interest || [] }));
   } catch (error) {
     $("status").textContent =
       "Couldn't load plants.json. If you opened index.html straight from your files, run a local server instead (see the README).";

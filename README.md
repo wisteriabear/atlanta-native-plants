@@ -1,6 +1,6 @@
 # Atlanta Native Plant Picker
 
-Small beginner website that recommends native plants in the Atlanta area. You answer three questions about your yard, optionally pick some goals, and get ranked plants plus a bloom calendar showing what flowers when. There is no backend and no build step.
+A small, static website that recommends native plants for the Atlanta area (Georgia Piedmont, roughly USDA zones 7b to 8a). You answer three questions about your yard, optionally pick some goals, and get ranked plants plus a bloom calendar showing what flowers when. There is no backend and no build step.
 
 ## Run it locally
 
@@ -37,7 +37,7 @@ git push -u origin main
 | `app.js` | Loads `plants.json`, filters and ranks plants, draws cards and the bloom calendar, saves your list in `localStorage` |
 | `plants.json` | The plant dataset (the part that matters most) |
 
-**Ranking:** a plant must match the chosen sun, moisture, and space. "Tidy" (tidiness 4 or 5) and "Evergreen" are strict filters. The other goals add points. Ties are broken by `wildlife_value`.
+**Ranking:** a plant must match the chosen sun, moisture, and space. "Tidy" (tidiness 4 or 5), "Evergreen", and "Winter interest" are strict filters. The other goals add points. Ties are broken by `wildlife_value`.
 
 ## Plant data format
 
@@ -57,6 +57,7 @@ Each entry in `plants.json` looks like this:
   "bloom_months": [6, 7, 8, 9],
   "wildlife": ["bees", "butterflies", "birds"],
   "host_for": [],
+  "winter_interest": ["seed heads"],
   "wildlife_value": 4,
   "tidy": 4,
   "notes": "Leave the seedheads for finches. Tolerates clay and drought."
@@ -69,6 +70,7 @@ Each entry in `plants.json` looks like this:
 - `bloom_months`: numbers 1 to 12 (use `[]` for foliage plants)
 - `wildlife`: tags used by the goals: `bees`, `butterflies`, `hummingbirds`, `birds`
 - `host_for`: caterpillar or butterfly species the plant hosts (empty if none)
+- `winter_interest`: short labels for what a plant offers in winter, such as `evergreen foliage`, `berries`, `peeling bark`, or `seed heads` (empty if nothing)
 - `wildlife_value` and `tidy`: 1 to 5 editorial ratings, not measurements
 - Optional: `photo` (URL) and `photo_credit`. Only use images whose license allows it, such as Creative Commons photos from iNaturalist or Wikimedia Commons, and credit them.
 
