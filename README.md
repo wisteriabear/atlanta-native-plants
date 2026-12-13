@@ -1,6 +1,6 @@
 # Atlanta Native Plant Picker
 
-A small, static website that recommends native plants for the Atlanta area (Georgia Piedmont, roughly USDA zones 7b to 8a). You answer three questions about your yard, optionally pick some goals, and get ranked plants plus a bloom calendar showing what flowers when. There is no backend and no build step.
+Small beginner website that recommends native plants in the Atlanta area. You answer three questions about your yard, optionally pick some goals, and get ranked plants plus a bloom calendar showing what flowers when. There is no backend and no build step.
 
 ## Run it locally
 
