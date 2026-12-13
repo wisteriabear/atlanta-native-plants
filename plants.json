@@ -12,6 +12,7 @@
     "bloom_months": [3, 4],
     "wildlife": ["bees", "birds"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Pink-purple flowers before the leaves emerge. Adapts well to Georgia clay."
@@ -29,6 +30,7 @@
     "bloom_months": [4],
     "wildlife": ["birds"],
     "host_for": ["many moth and butterfly caterpillars"],
+    "winter_interest": ["persistent leaves"],
     "wildlife_value": 5,
     "tidy": 4,
     "notes": "A keystone species for wildlife. Needs a lot of room and keep it away from buildings."
@@ -46,6 +48,7 @@
     "bloom_months": [4],
     "wildlife": ["birds", "bees"],
     "host_for": ["spring azure butterfly"],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Does best with afternoon shade, mulch, and no wet feet. Stressed trees are prone to disease."
@@ -63,6 +66,7 @@
     "bloom_months": [6, 7],
     "wildlife": ["bees", "birds"],
     "host_for": [],
+    "winter_interest": ["seed capsules", "furrowed bark"],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Late-spring to summer bloom for bees and brilliant red fall color. Prefers acidic, well-drained soil."
@@ -80,6 +84,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["bees", "birds"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Fragrant, feathery white flowers. A good small tree for a front yard."
@@ -97,6 +102,7 @@
     "bloom_months": [5],
     "wildlife": ["bees", "birds"],
     "host_for": ["Henry's elfin butterfly"],
+    "winter_interest": ["evergreen foliage", "berries"],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Evergreen screen with winter berries. Female plants need a nearby male to fruit."
@@ -114,6 +120,7 @@
     "bloom_months": [5, 6, 7],
     "wildlife": ["bees"],
     "host_for": [],
+    "winter_interest": ["peeling bark", "dried flower heads"],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Peeling bark and red fall leaves. Handles dry shade once established."
@@ -131,6 +138,7 @@
     "bloom_months": [6, 7],
     "wildlife": ["bees", "birds"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Vivid purple berries in fall feed birds. Prune hard in late winter to keep it compact."
@@ -148,6 +156,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["bees", "butterflies"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Good for rain gardens and wet clay. Red fall color. Spreads by suckers."
@@ -165,6 +174,7 @@
     "bloom_months": [5, 6],
     "wildlife": ["bees", "birds"],
     "host_for": [],
+    "winter_interest": ["evergreen foliage"],
     "wildlife_value": 3,
     "tidy": 5,
     "notes": "A tidy evergreen alternative to boxwood. Female plants need a male nearby for berries."
@@ -182,6 +192,7 @@
     "bloom_months": [7, 8],
     "wildlife": ["bees", "butterflies"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Fragrant midsummer flowers. Tolerates wet soil. Compact cultivars are available."
@@ -199,6 +210,7 @@
     "bloom_months": [6, 7, 8],
     "wildlife": ["bees", "butterflies", "birds"],
     "host_for": [],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 4,
     "tidy": 2,
     "notes": "Needs consistently wet soil. Best for rain gardens, pond edges, and low spots."
@@ -216,6 +228,7 @@
     "bloom_months": [3],
     "wildlife": ["birds"],
     "host_for": ["spicebush swallowtail"],
+    "winter_interest": [],
     "wildlife_value": 5,
     "tidy": 3,
     "notes": "Host plant for the spicebush swallowtail. Yellow fall color and early spring flowers."
@@ -233,6 +246,7 @@
     "bloom_months": [3, 4],
     "wildlife": ["hummingbirds", "butterflies", "bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 3,
     "notes": "Fragrant pink spring flowers. Prefers acidic, well-drained soil."
@@ -250,6 +264,7 @@
     "bloom_months": [5, 6],
     "wildlife": ["bees"],
     "host_for": [],
+    "winter_interest": ["evergreen foliage"],
     "wildlife_value": 3,
     "tidy": 5,
     "notes": "Showy evergreen. Best on slopes with good drainage and struggles in heavy clay. Toxic if eaten."
@@ -267,6 +282,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 2,
     "tidy": 3,
     "notes": "Maroon flowers with a fruity scent. Tolerates shade."
@@ -284,6 +300,7 @@
     "bloom_months": [6, 7, 8, 9],
     "wildlife": ["bees", "butterflies", "birds"],
     "host_for": [],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Leave the seedheads for finches. Tolerates clay and drought."
@@ -301,6 +318,7 @@
     "bloom_months": [7, 8, 9, 10],
     "wildlife": ["bees", "butterflies", "birds"],
     "host_for": [],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Long-blooming black-eyed Susan type that spreads into tidy clumps."
@@ -318,6 +336,7 @@
     "bloom_months": [6, 7, 8],
     "wildlife": ["bees", "butterflies", "hummingbirds"],
     "host_for": [],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Can get powdery mildew in humid summers, so give it airflow."
@@ -335,6 +354,7 @@
     "bloom_months": [7, 8, 9],
     "wildlife": ["bees", "butterflies"],
     "host_for": [],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 5,
     "tidy": 3,
     "notes": "A pollinator magnet with silvery bracts. Aromatic and spreads by rhizomes."
@@ -352,6 +372,7 @@
     "bloom_months": [5, 6, 7, 8],
     "wildlife": ["bees", "butterflies"],
     "host_for": ["monarch butterfly"],
+    "winter_interest": [],
     "wildlife_value": 5,
     "tidy": 4,
     "notes": "Needs excellent drainage. Has a taproot, so avoid moving it once planted."
@@ -369,6 +390,7 @@
     "bloom_months": [6, 7, 8],
     "wildlife": ["bees", "butterflies"],
     "host_for": ["monarch butterfly"],
+    "winter_interest": [],
     "wildlife_value": 5,
     "tidy": 3,
     "notes": "Pink flowers for monarchs. Does well in rain gardens and average garden soil."
@@ -386,6 +408,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["hummingbirds", "bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Early hummingbird food. Self-seeds gently and tolerates dry shade."
@@ -403,6 +426,7 @@
     "bloom_months": [7, 8, 9],
     "wildlife": ["hummingbirds", "butterflies"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Brilliant red spikes. Needs consistent moisture. Short-lived but self-seeds."
@@ -420,6 +444,7 @@
     "bloom_months": [4, 5, 6],
     "wildlife": ["bees", "butterflies", "birds"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Cheerful and drought tolerant. May be short-lived, and the seeds feed finches."
@@ -437,6 +462,7 @@
     "bloom_months": [7, 8, 9],
     "wildlife": ["butterflies", "bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 2,
     "notes": "Very tall. Best at the back of a border or in a rain garden."
@@ -454,6 +480,7 @@
     "bloom_months": [9, 10, 11],
     "wildlife": ["bees", "butterflies", "birds"],
     "host_for": ["many moth caterpillars"],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 5,
     "tidy": 3,
     "notes": "Insect-pollinated, so it isn't the main cause of fall hay fever. Can spread, so cut back in spring."
@@ -471,6 +498,7 @@
     "bloom_months": [10, 11],
     "wildlife": ["bees", "butterflies"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Late-season nectar when little else is blooming."
@@ -488,6 +516,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["bees"],
     "host_for": ["black swallowtail"],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Yellow spring flowers. Host plant for black swallowtail caterpillars."
@@ -505,6 +534,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["butterflies", "bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "Fragrant blue spring flowers under trees."
@@ -522,6 +552,7 @@
     "bloom_months": [4, 5],
     "wildlife": ["bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 2,
     "tidy": 5,
     "notes": "Neat, low foliage with white spring flower spikes. Great under trees."
@@ -539,6 +570,7 @@
     "bloom_months": [4, 5, 6],
     "wildlife": ["bees"],
     "host_for": [],
+    "winter_interest": [],
     "wildlife_value": 2,
     "tidy": 5,
     "notes": "Low, tidy groundcover with yellow flowers in spring and sporadic rebloom."
@@ -556,6 +588,7 @@
     "bloom_months": [3, 4],
     "wildlife": [],
     "host_for": [],
+    "winter_interest": ["evergreen foliage"],
     "wildlife_value": 2,
     "tidy": 5,
     "notes": "Evergreen, mottled leaves. The flowers hide at soil level."
@@ -573,6 +606,7 @@
     "bloom_months": [],
     "wildlife": [],
     "host_for": [],
+    "winter_interest": ["evergreen foliage"],
     "wildlife_value": 2,
     "tidy": 5,
     "notes": "Evergreen fern that handles dry shade and slopes. Very low maintenance."
@@ -590,6 +624,7 @@
     "bloom_months": [8, 9, 10],
     "wildlife": ["birds"],
     "host_for": ["skipper butterflies"],
+    "winter_interest": ["bronze foliage", "seed heads"],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Copper fall color. Leave it standing through winter for cover and seeds."
@@ -607,6 +642,7 @@
     "bloom_months": [10, 11],
     "wildlife": ["birds"],
     "host_for": [],
+    "winter_interest": ["seed plumes"],
     "wildlife_value": 3,
     "tidy": 5,
     "notes": "Pink fall plumes. Cut back in late winter."
@@ -624,6 +660,7 @@
     "bloom_months": [6, 7, 8, 9],
     "wildlife": ["birds"],
     "host_for": [],
+    "winter_interest": ["seed heads"],
     "wildlife_value": 3,
     "tidy": 4,
     "notes": "One of the few native grasses for shade. Can self-seed aggressively."
@@ -641,6 +678,7 @@
     "bloom_months": [8, 9, 10],
     "wildlife": ["birds"],
     "host_for": ["skipper butterflies"],
+    "winter_interest": ["standing stems", "seed heads"],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Tough and adaptable. Upright cultivars stay tidier than the straight species."
@@ -658,6 +696,7 @@
     "bloom_months": [2, 3, 4],
     "wildlife": ["bees"],
     "host_for": [],
+    "winter_interest": ["evergreen foliage"],
     "wildlife_value": 3,
     "tidy": 3,
     "notes": "Fragrant yellow flowers in late winter. Needs a trellis. All parts are toxic."
@@ -675,8 +714,81 @@
     "bloom_months": [4, 5, 6, 9],
     "wildlife": ["hummingbirds", "bees"],
     "host_for": ["snowberry clearwing moth"],
+    "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
     "notes": "Not the invasive Japanese honeysuckle. Ask for Lonicera sempervirens by name."
+  },
+  {
+    "id": "acer-leucoderme",
+    "common": "Chalk maple",
+    "scientific": "Acer leucoderme",
+    "type": "tree",
+    "evergreen": false,
+    "sun": ["full", "part"],
+    "moisture": ["average", "dry"],
+    "height_ft": 25,
+    "width_ft": 20,
+    "bloom_months": [3, 4],
+    "wildlife": ["bees", "birds"],
+    "host_for": ["many moth caterpillars"],
+    "winter_interest": ["pale bark"],
+    "wildlife_value": 4,
+    "tidy": 4,
+    "notes": "Small understory maple with pale bark and orange-red fall color. More drought tolerant than most maples and a good fit for smaller yards."
+  },
+  {
+    "id": "ilex-verticillata",
+    "common": "Winterberry",
+    "scientific": "Ilex verticillata",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": ["full", "part"],
+    "moisture": ["average", "wet"],
+    "height_ft": 8,
+    "width_ft": 8,
+    "bloom_months": [5, 6],
+    "wildlife": ["bees", "birds"],
+    "host_for": [],
+    "winter_interest": ["berries"],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Deciduous holly with bright red berries that last into winter. Plant a male nearby, because only female plants make berries. Tolerates wet clay."
+  },
+  {
+    "id": "fothergilla-gardenii",
+    "common": "Dwarf fothergilla",
+    "scientific": "Fothergilla gardenii",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": ["full", "part"],
+    "moisture": ["average", "wet"],
+    "height_ft": 3,
+    "width_ft": 3,
+    "bloom_months": [3, 4],
+    "wildlife": ["bees"],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 5,
+    "notes": "Compact shrub with honey-scented white bottlebrush flowers in early spring and bright orange-red fall color. Prefers acidic soil."
+  },
+  {
+    "id": "rhododendron-calendulaceum",
+    "common": "Flame azalea",
+    "scientific": "Rhododendron calendulaceum",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": ["part", "full"],
+    "moisture": ["average"],
+    "height_ft": 8,
+    "width_ft": 8,
+    "bloom_months": [4, 5, 6],
+    "wildlife": ["hummingbirds", "butterflies", "bees"],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 3,
+    "notes": "Native to north Georgia and the southern Appalachians, with fiery orange to red flowers in late spring. Needs acidic, well-drained soil and does best with some afternoon shade. May struggle in heavy Atlanta clay or heat."
   }
 ]
