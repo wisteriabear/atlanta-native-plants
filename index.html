@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlanta Native Plant Picker</title>
+  <meta name="description" content="Find native plants for your Atlanta-area yard by sun, soil moisture, and space, with a bloom calendar.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Atlanta Native Plant Picker</h1>
+      <p class="lead">Describe your yard and get native plants for the Georgia Piedmont that suit it, plus a bloom calendar showing what's flowering when.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" aria-labelledby="quiz-title">
+      <h2 id="quiz-title">Your yard</h2>
+      <form id="quiz">
+        <div class="grid">
+          <div class="field">
+            <label for="sun">How much sun?</label>
+            <select id="sun" name="sun">
+              <option value="full">Full sun (6+ hours)</option>
+              <option value="part" selected>Part sun / part shade (3 to 6 hours)</option>
+              <option value="shade">Shade (under 3 hours)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="moisture">Soil moisture?</label>
+            <select id="moisture" name="moisture">
+              <option value="dry">Dry, drains fast</option>
+              <option value="average" selected>Average</option>
+              <option value="wet">Wet or soggy after rain</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="space">How much room?</label>
+            <select id="space" name="space">
+              <option value="small">Small bed (up to ~3 ft wide plants)</option>
+              <option value="medium" selected>Border or corner (up to ~8 ft wide)</option>
+              <option value="large">Open yard (anything, including trees)</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>What matters most? (optional)</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="goal" value="pollinators"> Bees and butterflies</label>
+            <label><input type="checkbox" name="goal" value="birds"> Birds</label>
+            <label><input type="checkbox" name="goal" value="hummingbirds"> Hummingbirds</label>
+            <label><input type="checkbox" name="goal" value="host"> Caterpillar host plants</label>
+            <label><input type="checkbox" name="goal" value="tidy"> Tidy, well-behaved look</label>
+            <label><input type="checkbox" name="goal" value="evergreen"> Evergreen</label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn">Show plants</button>
+      </form>
+      <details class="how">
+        <summary>How are results chosen?</summary>
+        <p>Plants must match your sun, moisture, and space answers. "Tidy" and "Evergreen" are strict filters. The other goals boost a plant's ranking. Ties are broken by an estimated wildlife value (1 to 5), which is a rough editorial rating, not a measurement.</p>
+      </details>
+    </section>
+
+    <p id="status" class="muted" role="status"></p>
+
+    <section id="results" aria-live="polite"></section>
+
+    <section class="card" id="saved-section" aria-labelledby="saved-title">
+      <h2 id="saved-title">My list</h2>
+      <div id="saved"></div>
+      <div id="saved-calendar"></div>
+      <div class="actions">
+        <button type="button" class="btn secondary" id="copy-list">Copy list</button>
+        <button type="button" class="btn secondary" id="print-list">Print</button>
+        <button type="button" class="btn secondary" id="clear-list">Clear</button>
+      </div>
+      <p id="copy-status" class="muted" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>This is a starter dataset for the Atlanta area and may contain errors. Please verify plants with local experts such as the Georgia Native Plant Society, UGA Extension, or a local native plant nursery before buying. Site conditions vary a lot from yard to yard.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
