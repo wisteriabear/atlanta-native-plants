@@ -16,6 +16,12 @@
   </header>
 
   <main class="wrap">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-find" class="tab" aria-selected="true" aria-controls="panel-find">Find plants</button>
+      <button type="button" role="tab" id="tab-catalog" class="tab" aria-selected="false" aria-controls="panel-catalog" tabindex="-1">Full catalog</button>
+    </div>
+
+    <div id="panel-find" role="tabpanel" aria-labelledby="tab-find">
     <section class="card" aria-labelledby="quiz-title">
       <h2 id="quiz-title">Your yard</h2>
       <form id="quiz">
@@ -72,6 +78,59 @@
     <p id="status" class="muted" role="status"></p>
 
     <section id="results" aria-live="polite"></section>
+    </div>
+
+    <div id="panel-catalog" role="tabpanel" aria-labelledby="tab-catalog" hidden>
+      <section class="card" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Full catalog</h2>
+        <div class="catalog-controls">
+          <div class="field">
+            <label for="cat-search">Search</label>
+            <input type="search" id="cat-search" placeholder="Name, wildlife, notes...">
+          </div>
+          <div class="field">
+            <label for="cat-type">Type</label>
+            <select id="cat-type"></select>
+          </div>
+          <div class="field">
+            <label for="cat-sun">Sun</label>
+            <select id="cat-sun"></select>
+          </div>
+          <div class="field">
+            <label for="cat-moisture">Moisture</label>
+            <select id="cat-moisture"></select>
+          </div>
+          <div class="field">
+            <label for="cat-sort">Sort by</label>
+            <select id="cat-sort">
+              <option value="name">Name (A to Z)</option>
+              <option value="type">Type</option>
+              <option value="size">Height (short to tall)</option>
+              <option value="bloom">First bloom month</option>
+            </select>
+          </div>
+        </div>
+        <p id="cat-count" class="muted" role="status"></p>
+        <div class="table-scroll">
+          <table class="catalog">
+            <thead>
+              <tr>
+                <th scope="col">Plant</th>
+                <th scope="col">Type</th>
+                <th scope="col">Sun</th>
+                <th scope="col">Moisture</th>
+                <th scope="col">Size</th>
+                <th scope="col">Blooms</th>
+                <th scope="col">Wildlife and winter interest</th>
+                <th scope="col">Notes</th>
+                <th scope="col">My list</th>
+              </tr>
+            </thead>
+            <tbody id="cat-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
 
     <section class="card" id="saved-section" aria-labelledby="saved-title">
       <h2 id="saved-title">My list</h2>

@@ -283,6 +283,7 @@ function toggleSaved(id) {
   saved = saved.includes(id) ? saved.filter((x) => x !== id) : [...saved, id];
   persistSaved();
   renderSaved();
+  renderCatalog();
   if (ranked.length) renderResults();
 }
 
@@ -321,11 +322,135 @@ function clearList() {
   saved = [];
   persistSaved();
   renderSaved();
+  renderCatalog();
   if (ranked.length) renderResults();
   $("copy-status").textContent = "";
 }
 
+/* ---------- tabs ---------- */
+
+function setupTabs() {
+  const tabs = [$("tab-find"), $("tab-catalog")];
+  const panels = { "tab-find": $("panel-find"), "tab-catalog": $("panel-catalog") };
+
+  const select = (tab) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      panels[t.id].hidden = !on;
+    });
+  };
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => select(tab));
+    tab.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+      const step = event.key === "ArrowRight" ? 1 : tabs.length - 1;
+      const next = tabs[(i + step) % tabs.length];
+      select(next);
+      next.focus();
+    });
+  });
+}
+
+/* ---------- full catalog ---------- */
+
+function fillSelect(select, allLabel, labels) {
+  select.append(el("option", { value: "" }, allLabel));
+  for (const [value, label] of Object.entries(labels)) {
+    select.append(el("option", { value }, label));
+  }
+}
+
+function setupCatalog() {
+  fillSelect($("cat-type"), "All types", TYPE_LABELS);
+  fillSelect($("cat-sun"), "Any sun", SUN_LABELS);
+  fillSelect($("cat-moisture"), "Any moisture", MOISTURE_LABELS);
+  $("cat-search").addEventListener("input", renderCatalog);
+  ["cat-type", "cat-sun", "cat-moisture", "cat-sort"].forEach((id) =>
+    $(id).addEventListener("change", renderCatalog)
+  );
+}
+
+function catalogRows() {
+  const query = $("cat-search").value.trim().toLowerCase();
+  const type = $("cat-type").value;
+  const sun = $("cat-sun").value;
+  const moisture = $("cat-moisture").value;
+  const sort = $("cat-sort").value;
+
+  const rows = plants.filter((p) => {
+    if (type && p.type !== type) return false;
+    if (sun && !p.sun.includes(sun)) return false;
+    if (moisture && !p.moisture.includes(moisture)) return false;
+    if (query) {
+      const haystack = [p.common, p.scientific, p.type, p.notes, ...p.wildlife, ...p.host_for, ...p.winter_interest]
+        .join(" ")
+        .toLowerCase();
+      if (!haystack.includes(query)) return false;
+    }
+    return true;
+  });
+
+  const firstBloom = (p) => (p.bloom_months.length ? Math.min(...p.bloom_months) : 13);
+  const byName = (a, b) => a.common.localeCompare(b.common);
+  const sorters = {
+    name: byName,
+    type: (a, b) => a.type.localeCompare(b.type) || byName(a, b),
+    size: (a, b) => a.height_ft - b.height_ft || byName(a, b),
+    bloom: (a, b) => firstBloom(a) - firstBloom(b) || byName(a, b),
+  };
+  return rows.sort(sorters[sort] || byName);
+}
+
+function catalogRow(p) {
+  const isSaved = saved.includes(p.id);
+  const extras = [...p.wildlife];
+  if (p.winter_interest.length) extras.push(`winter: ${p.winter_interest.join(", ")}`);
+
+  return el(
+    "tr",
+    {},
+    el("th", { scope: "row" }, el("span", { class: "cat-name" }, p.common), el("br"), el("span", { class: "sci" }, p.scientific)),
+    el("td", {}, TYPE_LABELS[p.type] || p.type),
+    el("td", {}, p.sun.map((s) => SUN_LABELS[s]).join(", ")),
+    el("td", {}, p.moisture.map((m) => MOISTURE_LABELS[m]).join(", ")),
+    el("td", {}, `${p.height_ft} x ${p.width_ft} ft`),
+    el("td", {}, monthText(p.bloom_months)),
+    el("td", {}, extras.length ? extras.join("; ") : "None listed"),
+    el("td", { class: "notes" }, p.notes),
+    el(
+      "td",
+      {},
+      el(
+        "button",
+        {
+          type: "button",
+          class: "btn secondary small",
+          "aria-pressed": String(isSaved),
+          onclick: () => toggleSaved(p.id),
+        },
+        isSaved ? "Remove" : "Add"
+      )
+    )
+  );
+}
+
+function renderCatalog() {
+  const rows = catalogRows();
+  const body = $("cat-body");
+  clear(body);
+  $("cat-count").textContent = `Showing ${rows.length} of ${plants.length} plants`;
+  if (rows.length === 0) {
+    body.append(el("tr", {}, el("td", { colspan: "9" }, "No plants match those filters.")));
+    return;
+  }
+  rows.forEach((p) => body.append(catalogRow(p)));
+}
+
 async function init() {
+  setupTabs();
   $("quiz").addEventListener("submit", onSubmit);
   $("copy-list").addEventListener("click", copyList);
   $("print-list").addEventListener("click", () => window.print());
@@ -340,9 +465,12 @@ async function init() {
   } catch (error) {
     $("status").textContent =
       "Couldn't load plants.json. If you opened index.html straight from your files, run a local server instead (see the README).";
+    $("cat-count").textContent = "The plant list couldn't be loaded.";
     return;
   }
   renderSaved();
+  setupCatalog();
+  renderCatalog();
 }
 
 init();
