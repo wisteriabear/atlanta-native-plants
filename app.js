@@ -412,6 +412,12 @@ function catalogRow(p) {
   return el(
     "tr",
     {},
+    el(
+      "td",
+      { class: "photo-cell" },
+      p.photo ? el("img", { class: "thumb", src: p.photo, alt: p.common, loading: "lazy" }) : null,
+      p.photo && p.photo_credit ? el("div", { class: "credit" }, p.photo_credit) : null
+    ),
     el("th", { scope: "row" }, el("span", { class: "cat-name" }, p.common), el("br"), el("span", { class: "sci" }, p.scientific)),
     el("td", {}, TYPE_LABELS[p.type] || p.type),
     el("td", {}, p.sun.map((s) => SUN_LABELS[s]).join(", ")),
@@ -443,7 +449,7 @@ function renderCatalog() {
   clear(body);
   $("cat-count").textContent = `Showing ${rows.length} of ${plants.length} plants`;
   if (rows.length === 0) {
-    body.append(el("tr", {}, el("td", { colspan: "9" }, "No plants match those filters.")));
+    body.append(el("tr", {}, el("td", { colspan: "10" }, "No plants match those filters.")));
     return;
   }
   rows.forEach((p) => body.append(catalogRow(p)));

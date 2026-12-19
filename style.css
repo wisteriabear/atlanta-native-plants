@@ -150,7 +150,10 @@ legend { padding: 0 6px; font-weight: 600; }
 
 .catalog-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 8px; }
 .table-scroll { overflow-x: auto; }
-table.catalog { border-collapse: collapse; width: 100%; min-width: 64rem; font-size: 0.9rem; }
+table.catalog { border-collapse: collapse; width: 100%; min-width: 72rem; font-size: 0.9rem; }
+.catalog .photo-cell { width: 110px; }
+.catalog img.thumb { display: block; width: 96px; height: 72px; object-fit: cover; border-radius: 6px; }
+.catalog .credit { font-size: 0.7rem; color: var(--muted); max-width: 96px; margin-top: 2px; }
 .catalog th, .catalog td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
 .catalog thead th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
 .catalog .cat-name { font-weight: 600; }
