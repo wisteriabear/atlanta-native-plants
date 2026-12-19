@@ -160,8 +160,19 @@ table.catalog { border-collapse: collapse; width: 100%; min-width: 72rem; font-s
 .catalog .sci { font-style: italic; color: var(--muted); }
 .catalog td.notes { max-width: 22rem; color: var(--muted); }
 
+.avoid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 16px 0; }
+.plant.avoid p { margin: 0; }
+.plant.avoid .label { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
+.chip { background: var(--tag); border: 1px solid var(--border); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 0.85rem; color: var(--text); }
+button.chip { cursor: pointer; color: var(--accent); border-color: var(--accent); background: transparent; }
+button.chip:hover { background: var(--tag); }
+button.chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.small-print { font-size: 0.85rem; }
+.small-print a { color: var(--accent); }
+
 @media print {
-  .tabs, #panel-catalog, .site-header, form, .how, #results, .actions, .site-footer, #status { display: none !important; }
+  .tabs, #panel-catalog, #panel-avoid, .site-header, form, .how, #results, .actions, .site-footer, #status { display: none !important; }
   body { background: #fff; color: #000; }
   .card { border: 0; }
 }

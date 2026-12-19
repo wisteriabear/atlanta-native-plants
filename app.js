@@ -19,6 +19,8 @@ const MAX_RESULTS = 15;
 let plants = [];
 let ranked = [];
 let saved = loadSaved();
+let invasives = [];
+let showTab = () => {};
 
 const $ = (id) => document.getElementById(id);
 
@@ -330,8 +332,12 @@ function clearList() {
 /* ---------- tabs ---------- */
 
 function setupTabs() {
-  const tabs = [$("tab-find"), $("tab-catalog")];
-  const panels = { "tab-find": $("panel-find"), "tab-catalog": $("panel-catalog") };
+  const tabs = [$("tab-find"), $("tab-catalog"), $("tab-avoid")];
+  const panels = {
+    "tab-find": $("panel-find"),
+    "tab-catalog": $("panel-catalog"),
+    "tab-avoid": $("panel-avoid"),
+  };
 
   const select = (tab) => {
     tabs.forEach((t) => {
@@ -341,6 +347,8 @@ function setupTabs() {
       panels[t.id].hidden = !on;
     });
   };
+
+  showTab = (id) => select($(id));
 
   tabs.forEach((tab, i) => {
     tab.addEventListener("click", () => select(tab));
@@ -455,6 +463,60 @@ function renderCatalog() {
   rows.forEach((p) => body.append(catalogRow(p)));
 }
 
+/* ---------- avoid and swap ---------- */
+
+function goToCatalog(plant) {
+  $("cat-type").value = "";
+  $("cat-sun").value = "";
+  $("cat-moisture").value = "";
+  $("cat-sort").value = "name";
+  $("cat-search").value = plant.common;
+  renderCatalog();
+  showTab("tab-catalog");
+  $("panel-catalog").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function plantChips(ids) {
+  return ids
+    .map((id) => plants.find((p) => p.id === id))
+    .filter(Boolean)
+    .map((p) =>
+      el("li", {}, el("button", { type: "button", class: "chip", onclick: () => goToCatalog(p) }, p.common))
+    );
+}
+
+function avoidCard(item) {
+  const recommended = [
+    ...plantChips(item.recommended_ids),
+    ...item.recommended_other.map((name) => el("li", { class: "chip plain" }, name)),
+  ];
+  const suggested = plantChips(item.suggested_ids);
+
+  return el(
+    "article",
+    { class: "plant avoid" },
+    el("h3", {}, item.common),
+    el("p", { class: "sci" }, item.scientific),
+    el("p", {}, item.why),
+    recommended.length
+      ? el("div", {}, el("p", { class: "label" }, `Native swaps recommended by ${item.recommended_source}`), el("ul", { class: "chips" }, recommended))
+      : null,
+    suggested.length
+      ? el("div", {}, el("p", { class: "label" }, "Ideas from this catalog"), el("ul", { class: "chips" }, suggested))
+      : null
+  );
+}
+
+function renderAvoid() {
+  const box = $("avoid-list");
+  clear(box);
+  if (invasives.length === 0) {
+    box.append(el("p", { class: "muted" }, "The avoid list couldn't be loaded."));
+    return;
+  }
+  invasives.forEach((item) => box.append(avoidCard(item)));
+}
+
 async function init() {
   setupTabs();
   $("quiz").addEventListener("submit", onSubmit);
@@ -477,6 +539,15 @@ async function init() {
   renderSaved();
   setupCatalog();
   renderCatalog();
+
+  try {
+    const response = await fetch("invasives.json");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    invasives = await response.json();
+  } catch (error) {
+    invasives = [];
+  }
+  renderAvoid();
 }
 
 init();

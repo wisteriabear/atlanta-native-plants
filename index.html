@@ -19,6 +19,7 @@
     <div class="tabs" role="tablist" aria-label="Views">
       <button type="button" role="tab" id="tab-find" class="tab" aria-selected="true" aria-controls="panel-find">Find plants</button>
       <button type="button" role="tab" id="tab-catalog" class="tab" aria-selected="false" aria-controls="panel-catalog" tabindex="-1">Full catalog</button>
+      <button type="button" role="tab" id="tab-avoid" class="tab" aria-selected="false" aria-controls="panel-avoid" tabindex="-1">Avoid and swap</button>
     </div>
 
     <div id="panel-find" role="tabpanel" aria-labelledby="tab-find">
@@ -130,6 +131,21 @@
             <tbody id="cat-body"></tbody>
           </table>
         </div>
+      </section>
+    </div>
+
+    <div id="panel-avoid" role="tabpanel" aria-labelledby="tab-avoid" hidden>
+      <section class="card" aria-labelledby="avoid-title">
+        <h2 id="avoid-title">Plants to avoid, and what to plant instead</h2>
+        <p class="muted">These common landscape plants are on Trees Atlanta's list of invasive plants. They escape from yards and crowd out native plants. Click any native plant to find it in the catalog.</p>
+        <div id="avoid-list" class="avoid-grid"></div>
+        <p class="muted small-print">
+          Sources:
+          <a href="https://www.treesatlanta.org/resources/atlantas-top-invasive-plants/" target="_blank" rel="noopener">Trees Atlanta, Atlanta's Top Invasive Plants</a>
+          and
+          <a href="https://site.extension.uga.edu/forsyth/native-flowering-tree-options-to-replace-invasive-bradford-pears" target="_blank" rel="noopener">UGA Extension (Forsyth County), native replacements for Bradford pears</a>.
+          "Recommended" swaps come from those sources. "Ideas from this catalog" are this site's own suggestions and are not from a source. Invasive status and advice can vary by site, so check with your county Extension office if you're unsure.
+        </p>
       </section>
     </div>
 

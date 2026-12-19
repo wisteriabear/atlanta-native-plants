@@ -1,0 +1,132 @@
+[
+  {
+    "id": "callery-pear",
+    "common": "Callery pear (Bradford pear)",
+    "scientific": "Pyrus calleryana",
+    "why": "Seedlings and hybrids escape into forests and field edges, birds spread the fruit, and the branches split easily in storms.",
+    "recommended_source": "UGA Extension (Forsyth County)",
+    "recommended_ids": ["cercis-canadensis", "chionanthus-virginicus"],
+    "recommended_other": ["Chickasaw plum (Prunus angustifolia)"],
+    "suggested_ids": ["cornus-florida", "oxydendrum-arboreum"]
+  },
+  {
+    "id": "english-ivy",
+    "common": "English ivy",
+    "scientific": "Hedera helix",
+    "why": "Climbs trees and adds weight and wind catch that make them more likely to fall, and it blocks native plants from regrowing.",
+    "recommended_source": "",
+    "recommended_ids": [],
+    "recommended_other": [],
+    "suggested_ids": ["tiarella-cordifolia", "chrysogonum-virginianum", "hexastylis-arifolia", "polystichum-acrostichoides"]
+  },
+  {
+    "id": "chinese-privet",
+    "common": "Chinese, glossy, and Japanese privet",
+    "scientific": "Ligustrum sinense, L. lucidum, L. japonicum",
+    "why": "Shades out everything beneath it and forms dense stands where little else can grow.",
+    "recommended_source": "",
+    "recommended_ids": [],
+    "recommended_other": [],
+    "suggested_ids": ["ilex-glabra", "ilex-opaca"]
+  },
+  {
+    "id": "japanese-honeysuckle",
+    "common": "Japanese honeysuckle",
+    "scientific": "Lonicera japonica",
+    "why": "Blankets the forest floor, cuts into young tree bark, and blocks sunlight from reaching other plants.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": ["lonicera-sempervirens"],
+    "recommended_other": [],
+    "suggested_ids": ["gelsemium-sempervirens"]
+  },
+  {
+    "id": "nandina",
+    "common": "Heavenly bamboo (Nandina)",
+    "scientific": "Nandina domestica",
+    "why": "Spreads into forests, and its berries can poison birds.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": [],
+    "recommended_other": ["Devil's walking stick (Aralia spinosa)"],
+    "suggested_ids": ["ilex-glabra", "fothergilla-gardenii", "callicarpa-americana", "ilex-verticillata"]
+  },
+  {
+    "id": "asian-wisteria",
+    "common": "Chinese and Japanese wisteria",
+    "scientific": "Wisteria sinensis, W. floribunda",
+    "why": "Wraps around trees and starves them, and spreads across the forest floor.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": [],
+    "recommended_other": ["American wisteria (Wisteria frutescens)"],
+    "suggested_ids": ["lonicera-sempervirens", "gelsemium-sempervirens"]
+  },
+  {
+    "id": "mimosa",
+    "common": "Mimosa (silk tree)",
+    "scientific": "Albizia julibrissin",
+    "why": "Produces seed very quickly and outcompetes native forest species.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": [],
+    "recommended_other": ["Sunshine mimosa (Mimosa strigillosa), a groundcover with similar flowers"],
+    "suggested_ids": ["cercis-canadensis", "chionanthus-virginicus", "oxydendrum-arboreum"]
+  },
+  {
+    "id": "periwinkle",
+    "common": "Periwinkle (Vinca)",
+    "scientific": "Vinca major, V. minor",
+    "why": "Forms dense patches that smother native wildflowers.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": ["phlox-divaricata"],
+    "recommended_other": ["Garden phlox (Phlox paniculata)"],
+    "suggested_ids": ["chrysogonum-virginianum", "tiarella-cordifolia"]
+  },
+  {
+    "id": "monkey-grass",
+    "common": "Mondo grass and monkey grass (Liriope)",
+    "scientific": "Ophiopogon japonicus, Liriope muscari, L. spicata",
+    "why": "Forms thick mats that smother the native plants growing beneath.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": [],
+    "recommended_other": ["Native ferns for shade", "Blue-eyed grass (Sisyrinchium species) for sunny spots"],
+    "suggested_ids": ["polystichum-acrostichoides", "chrysogonum-virginianum", "hexastylis-arifolia"]
+  },
+  {
+    "id": "asian-hollies",
+    "common": "Chinese holly and Japanese holly",
+    "scientific": "Ilex cornuta, Ilex crenata",
+    "why": "Spread from gardens into forests and take up space that native shrubs could use.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": ["ilex-opaca", "ilex-verticillata", "ilex-glabra"],
+    "recommended_other": ["Possumhaw (Ilex decidua)"],
+    "suggested_ids": []
+  },
+  {
+    "id": "burning-bush",
+    "common": "Winged burning bush",
+    "scientific": "Euonymus alatus",
+    "why": "Crowds out native plants and reduces the diversity of what grows around it.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": [],
+    "recommended_other": ["Hearts-a-bustin' (Euonymus americanus)", "Red or black chokeberry (Aronia arbutifolia, A. melanocarpa)", "Highbush blueberry (Vaccinium corymbosum)"],
+    "suggested_ids": ["fothergilla-gardenii", "hydrangea-quercifolia"]
+  },
+  {
+    "id": "rose-of-sharon",
+    "common": "Rose of Sharon",
+    "scientific": "Hibiscus syriacus",
+    "why": "Wind-dispersed seeds create large, dense patches.",
+    "recommended_source": "Trees Atlanta",
+    "recommended_ids": [],
+    "recommended_other": ["Swamp rosemallow (Hibiscus grandiflorus)", "Scarlet rosemallow (Hibiscus coccineus)"],
+    "suggested_ids": ["clethra-alnifolia"]
+  },
+  {
+    "id": "silverthorn",
+    "common": "Silverthorn and autumn olive",
+    "scientific": "Elaeagnus pungens, E. umbellata",
+    "why": "Birds spread the fruit, and hedges planted along busy roads have been linked to bird deaths.",
+    "recommended_source": "",
+    "recommended_ids": [],
+    "recommended_other": [],
+    "suggested_ids": ["ilex-glabra", "callicarpa-americana"]
+  }
+]

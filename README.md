@@ -36,6 +36,7 @@ git push -u origin main
 | `style.css` | Styling, including dark mode and print styles |
 | `app.js` | Loads `plants.json`, filters and ranks plants, draws cards and the bloom calendar, saves your list in `localStorage` |
 | `plants.json` | The plant dataset (the part that matters most) |
+| `invasives.json` | The "Avoid and swap" list: invasive plants, why they're a problem, and native swaps. `recommended_*` fields come from the cited sources (Trees Atlanta, UGA Extension); `suggested_ids` are this site's own ideas. Plant ids must match entries in `plants.json`. |
 
 **Ranking:** a plant must match the chosen sun, moisture, and space. "Tidy" (tidiness 4 or 5), "Evergreen", and "Winter interest" are strict filters. The other goals add points. Ties are broken by `wildlife_value`.
 
