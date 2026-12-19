@@ -74,6 +74,17 @@ Each entry in `plants.json` looks like this:
 - `wildlife_value` and `tidy`: 1 to 5 editorial ratings, not measurements
 - Optional: `photo` (URL) and `photo_credit`. Only use images whose license allows it, such as Creative Commons photos from iNaturalist or Wikimedia Commons, and credit them.
 
+## Adding photos automatically
+
+`tools/add_photos.py` looks up each plant's lead photo on Wikipedia, reads its license and author from Wikimedia Commons, and keeps it only if the license allows reuse with credit (CC0, public domain, CC BY, CC BY-SA). It fills in `photo` and `photo_credit`. Run it on your own computer, since it needs internet access:
+
+```bash
+python3 tools/add_photos.py --dry-run   # preview, changes nothing
+python3 tools/add_photos.py             # updates plants.json (keeps plants.json.bak)
+```
+
+Before running, put your email or site in the `USER_AGENT` line at the top of the script, which Wikimedia asks for. Then open `photo-review.txt` and click through the "check it" links. The lead photo is usually the right species, but sometimes it's a close-up, a cultivar, or a different plant. Delete or replace any wrong `photo` entries by hand. The credit text is shown under each photo, which satisfies the attribution that CC BY licenses require.
+
 ## Important caveats
 
 - The starter list of about 40 plants was compiled quickly and **has not been reviewed by a botanist or local expert**. Verify every entry before relying on it, ideally with the Georgia Native Plant Society, UGA Extension, or a local native nursery.
