@@ -495,6 +495,8 @@ function avoidCard(item) {
   return el(
     "article",
     { class: "plant avoid" },
+    item.photo ? el("img", { src: item.photo, alt: item.common, loading: "lazy" }) : null,
+    item.photo && item.photo_credit ? el("p", { class: "credit" }, item.photo_credit) : null,
     el("h3", {}, item.common),
     el("p", { class: "sci" }, item.scientific),
     el("p", {}, item.why),

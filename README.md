@@ -81,7 +81,7 @@ Each entry in `plants.json` looks like this:
 
 ```bash
 python3 tools/add_photos.py --dry-run   # preview, changes nothing
-python3 tools/add_photos.py             # updates plants.json (keeps plants.json.bak)
+python3 tools/add_photos.py             # updates plants.json and invasives.json (keeps .bak copies)
 ```
 
 Before running, put your email or site in the `USER_AGENT` line at the top of the script, which Wikimedia asks for. Then open `photo-review.txt` and click through the "check it" links. The lead photo is usually the right species, but sometimes it's a close-up, a cultivar, or a different plant. Delete or replace any wrong `photo` entries by hand. The credit text is shown under each photo, which satisfies the attribution that CC BY licenses require.
