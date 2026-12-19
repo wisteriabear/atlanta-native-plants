@@ -5,9 +5,19 @@
     "scientific": "Pyrus calleryana",
     "why": "Seedlings and hybrids escape into forests and field edges, birds spread the fruit, and the branches split easily in storms.",
     "recommended_source": "UGA Extension (Forsyth County)",
-    "recommended_ids": ["cercis-canadensis", "chionanthus-virginicus"],
-    "recommended_other": ["Chickasaw plum (Prunus angustifolia)"],
-    "suggested_ids": ["cornus-florida", "oxydendrum-arboreum"]
+    "recommended_ids": [
+      "cercis-canadensis",
+      "chionanthus-virginicus"
+    ],
+    "recommended_other": [
+      "Chickasaw plum (Prunus angustifolia)"
+    ],
+    "suggested_ids": [
+      "cornus-florida",
+      "oxydendrum-arboreum"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pyrus_calleryana.JPG/960px-Pyrus_calleryana.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Bruce Marlin, CC BY 3.0 (Wikimedia Commons)"
   },
   {
     "id": "english-ivy",
@@ -17,7 +27,14 @@
     "recommended_source": "",
     "recommended_ids": [],
     "recommended_other": [],
-    "suggested_ids": ["tiarella-cordifolia", "chrysogonum-virginianum", "hexastylis-arifolia", "polystichum-acrostichoides"]
+    "suggested_ids": [
+      "tiarella-cordifolia",
+      "chrysogonum-virginianum",
+      "hexastylis-arifolia",
+      "polystichum-acrostichoides"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hedera_helix_Dover.jpg/960px-Hedera_helix_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: kallerna, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "chinese-privet",
@@ -27,7 +44,12 @@
     "recommended_source": "",
     "recommended_ids": [],
     "recommended_other": [],
-    "suggested_ids": ["ilex-glabra", "ilex-opaca"]
+    "suggested_ids": [
+      "ilex-glabra",
+      "ilex-opaca"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ligustrum_sinense.jpg/960px-Ligustrum_sinense.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Unknown author, CC BY-SA 2.5 (Wikimedia Commons)"
   },
   {
     "id": "japanese-honeysuckle",
@@ -35,9 +57,15 @@
     "scientific": "Lonicera japonica",
     "why": "Blankets the forest floor, cuts into young tree bark, and blocks sunlight from reaching other plants.",
     "recommended_source": "Trees Atlanta",
-    "recommended_ids": ["lonicera-sempervirens"],
+    "recommended_ids": [
+      "lonicera-sempervirens"
+    ],
     "recommended_other": [],
-    "suggested_ids": ["gelsemium-sempervirens"]
+    "suggested_ids": [
+      "gelsemium-sempervirens"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Honeysuckle-2.jpg/960px-Honeysuckle-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Aftabbanoori, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "nandina",
@@ -46,8 +74,17 @@
     "why": "Spreads into forests, and its berries can poison birds.",
     "recommended_source": "Trees Atlanta",
     "recommended_ids": [],
-    "recommended_other": ["Devil's walking stick (Aralia spinosa)"],
-    "suggested_ids": ["ilex-glabra", "fothergilla-gardenii", "callicarpa-americana", "ilex-verticillata"]
+    "recommended_other": [
+      "Devil's walking stick (Aralia spinosa)"
+    ],
+    "suggested_ids": [
+      "ilex-glabra",
+      "fothergilla-gardenii",
+      "callicarpa-americana",
+      "ilex-verticillata"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nandina_domestica_cv_Otafukunante1.jpg/960px-Nandina_domestica_cv_Otafukunante1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: KENPEI, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "asian-wisteria",
@@ -56,8 +93,15 @@
     "why": "Wraps around trees and starves them, and spreads across the forest floor.",
     "recommended_source": "Trees Atlanta",
     "recommended_ids": [],
-    "recommended_other": ["American wisteria (Wisteria frutescens)"],
-    "suggested_ids": ["lonicera-sempervirens", "gelsemium-sempervirens"]
+    "recommended_other": [
+      "American wisteria (Wisteria frutescens)"
+    ],
+    "suggested_ids": [
+      "lonicera-sempervirens",
+      "gelsemium-sempervirens"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Chinesischer_Blauregen_Detail_Bl%C3%BCtentraube.JPG/960px-Chinesischer_Blauregen_Detail_Bl%C3%BCtentraube.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: 3268zauber, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "mimosa",
@@ -66,8 +110,16 @@
     "why": "Produces seed very quickly and outcompetes native forest species.",
     "recommended_source": "Trees Atlanta",
     "recommended_ids": [],
-    "recommended_other": ["Sunshine mimosa (Mimosa strigillosa), a groundcover with similar flowers"],
-    "suggested_ids": ["cercis-canadensis", "chionanthus-virginicus", "oxydendrum-arboreum"]
+    "recommended_other": [
+      "Sunshine mimosa (Mimosa strigillosa), a groundcover with similar flowers"
+    ],
+    "suggested_ids": [
+      "cercis-canadensis",
+      "chionanthus-virginicus",
+      "oxydendrum-arboreum"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2018-07-08_11_10_27_Rosea_Mimosa_blossoms_along_the_ramp_from_southbound_Interstate_95_%28New_Jersey_Turnpike_Eastern_Spur%29_to_westbound_Interstate_280_%28Essex_Freeway%29_in_the_New_Jersey_Meadowlands%2C_within_Kearny%2C_Hudson_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Famartin, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "periwinkle",
@@ -75,9 +127,18 @@
     "scientific": "Vinca major, V. minor",
     "why": "Forms dense patches that smother native wildflowers.",
     "recommended_source": "Trees Atlanta",
-    "recommended_ids": ["phlox-divaricata"],
-    "recommended_other": ["Garden phlox (Phlox paniculata)"],
-    "suggested_ids": ["chrysogonum-virginianum", "tiarella-cordifolia"]
+    "recommended_ids": [
+      "phlox-divaricata"
+    ],
+    "recommended_other": [
+      "Garden phlox (Phlox paniculata)"
+    ],
+    "suggested_ids": [
+      "chrysogonum-virginianum",
+      "tiarella-cordifolia"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Vinca_major_-_Flower_and_bud.jpg/960px-Vinca_major_-_Flower_and_bud.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Didier Descouens, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "monkey-grass",
@@ -86,8 +147,17 @@
     "why": "Forms thick mats that smother the native plants growing beneath.",
     "recommended_source": "Trees Atlanta",
     "recommended_ids": [],
-    "recommended_other": ["Native ferns for shade", "Blue-eyed grass (Sisyrinchium species) for sunny spots"],
-    "suggested_ids": ["polystichum-acrostichoides", "chrysogonum-virginianum", "hexastylis-arifolia"]
+    "recommended_other": [
+      "Native ferns for shade",
+      "Blue-eyed grass (Sisyrinchium species) for sunny spots"
+    ],
+    "suggested_ids": [
+      "polystichum-acrostichoides",
+      "chrysogonum-virginianum",
+      "hexastylis-arifolia"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Japonska_ka%C4%8Dja_brada.jpg/960px-Japonska_ka%C4%8Dja_brada.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Shabicht, CC0 (Wikimedia Commons)"
   },
   {
     "id": "asian-hollies",
@@ -95,9 +165,17 @@
     "scientific": "Ilex cornuta, Ilex crenata",
     "why": "Spread from gardens into forests and take up space that native shrubs could use.",
     "recommended_source": "Trees Atlanta",
-    "recommended_ids": ["ilex-opaca", "ilex-verticillata", "ilex-glabra"],
-    "recommended_other": ["Possumhaw (Ilex decidua)"],
-    "suggested_ids": []
+    "recommended_ids": [
+      "ilex-opaca",
+      "ilex-verticillata",
+      "ilex-glabra"
+    ],
+    "recommended_other": [
+      "Possumhaw (Ilex decidua)"
+    ],
+    "suggested_ids": [],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ilexcornuta.JPG/960px-Ilexcornuta.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Casliber, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "burning-bush",
@@ -106,8 +184,17 @@
     "why": "Crowds out native plants and reduces the diversity of what grows around it.",
     "recommended_source": "Trees Atlanta",
     "recommended_ids": [],
-    "recommended_other": ["Hearts-a-bustin' (Euonymus americanus)", "Red or black chokeberry (Aronia arbutifolia, A. melanocarpa)", "Highbush blueberry (Vaccinium corymbosum)"],
-    "suggested_ids": ["fothergilla-gardenii", "hydrangea-quercifolia"]
+    "recommended_other": [
+      "Hearts-a-bustin' (Euonymus americanus)",
+      "Red or black chokeberry (Aronia arbutifolia, A. melanocarpa)",
+      "Highbush blueberry (Vaccinium corymbosum)"
+    ],
+    "suggested_ids": [
+      "fothergilla-gardenii",
+      "hydrangea-quercifolia"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Euonymous_alatus.jpg/960px-Euonymous_alatus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Chris Barton/Gif absarnt, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "rose-of-sharon",
@@ -116,8 +203,15 @@
     "why": "Wind-dispersed seeds create large, dense patches.",
     "recommended_source": "Trees Atlanta",
     "recommended_ids": [],
-    "recommended_other": ["Swamp rosemallow (Hibiscus grandiflorus)", "Scarlet rosemallow (Hibiscus coccineus)"],
-    "suggested_ids": ["clethra-alnifolia"]
+    "recommended_other": [
+      "Swamp rosemallow (Hibiscus grandiflorus)",
+      "Scarlet rosemallow (Hibiscus coccineus)"
+    ],
+    "suggested_ids": [
+      "clethra-alnifolia"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Hibiscus_Syriacus.JPG/960px-Hibiscus_Syriacus.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Kounce TexasRaiser, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "silverthorn",
@@ -127,6 +221,11 @@
     "recommended_source": "",
     "recommended_ids": [],
     "recommended_other": [],
-    "suggested_ids": ["ilex-glabra", "callicarpa-americana"]
+    "suggested_ids": [
+      "ilex-glabra",
+      "callicarpa-americana"
+    ],
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Elaeagnus_pungens_2307057.jpg/960px-Elaeagnus_pungens_2307057.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: James H. Miller, USDA Forest Service, Bugwood.org, CC BY 3.0 us (Wikimedia Commons)"
   }
 ]
