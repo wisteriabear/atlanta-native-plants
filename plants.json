@@ -5,17 +5,31 @@
     "scientific": "Cercis canadensis",
     "type": "tree",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 25,
     "width_ft": 30,
-    "bloom_months": [3, 4],
-    "wildlife": ["bees", "birds"],
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Pink-purple flowers before the leaves emerge. Adapts well to Georgia clay."
+    "notes": "Pink-purple flowers before the leaves emerge. Adapts well to Georgia clay.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/RedbudOhio02.jpg/960px-RedbudOhio02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Greg Hume, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "quercus-alba",
@@ -23,17 +37,32 @@
     "scientific": "Quercus alba",
     "type": "tree",
     "evergreen": false,
-    "sun": ["full"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 70,
     "width_ft": 70,
-    "bloom_months": [4],
-    "wildlife": ["birds"],
-    "host_for": ["many moth and butterfly caterpillars"],
-    "winter_interest": ["persistent leaves"],
+    "bloom_months": [
+      4
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [
+      "many moth and butterfly caterpillars"
+    ],
+    "winter_interest": [
+      "persistent leaves"
+    ],
     "wildlife_value": 5,
     "tidy": 4,
-    "notes": "A keystone species for wildlife. Needs a lot of room and keep it away from buildings."
+    "notes": "A keystone species for wildlife. Needs a lot of room and keep it away from buildings.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Keeler_Oak_Tree_-_distance_photo%2C_May_2013.jpg/960px-Keeler_Oak_Tree_-_distance_photo%2C_May_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Marty Aligata at English Wikipedia, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "cornus-florida",
@@ -41,17 +70,31 @@
     "scientific": "Cornus florida",
     "type": "tree",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 25,
     "width_ft": 25,
-    "bloom_months": [4],
-    "wildlife": ["birds", "bees"],
-    "host_for": ["spring azure butterfly"],
+    "bloom_months": [
+      4
+    ],
+    "wildlife": [
+      "birds",
+      "bees"
+    ],
+    "host_for": [
+      "spring azure butterfly"
+    ],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Does best with afternoon shade, mulch, and no wet feet. Stressed trees are prone to disease."
+    "notes": "Does best with afternoon shade, mulch, and no wet feet. Stressed trees are prone to disease.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Cornus_florida_Arkansas.jpg/960px-Cornus_florida_Arkansas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "oxydendrum-arboreum",
@@ -59,17 +102,34 @@
     "scientific": "Oxydendrum arboreum",
     "type": "tree",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 25,
     "width_ft": 15,
-    "bloom_months": [6, 7],
-    "wildlife": ["bees", "birds"],
+    "bloom_months": [
+      6,
+      7
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed capsules", "furrowed bark"],
+    "winter_interest": [
+      "seed capsules",
+      "furrowed bark"
+    ],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Late-spring to summer bloom for bees and brilliant red fall color. Prefers acidic, well-drained soil."
+    "notes": "Late-spring to summer bloom for bees and brilliant red fall color. Prefers acidic, well-drained soil.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Oxydendrum_arboreum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: Unknown author, Public domain (Wikimedia Commons)"
   },
   {
     "id": "chionanthus-virginicus",
@@ -77,17 +137,30 @@
     "scientific": "Chionanthus virginicus",
     "type": "tree",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 15,
     "width_ft": 15,
-    "bloom_months": [4, 5],
-    "wildlife": ["bees", "birds"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Fragrant, feathery white flowers. A good small tree for a front yard."
+    "notes": "Fragrant, feathery white flowers. A good small tree for a front yard.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chionanthus_virginicus_Arkansas.jpg/960px-Chionanthus_virginicus_Arkansas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "ilex-opaca",
@@ -95,17 +168,35 @@
     "scientific": "Ilex opaca",
     "type": "tree",
     "evergreen": true,
-    "sun": ["full", "part", "shade"],
-    "moisture": ["average"],
+    "sun": [
+      "full",
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 40,
     "width_ft": 20,
-    "bloom_months": [5],
-    "wildlife": ["bees", "birds"],
-    "host_for": ["Henry's elfin butterfly"],
-    "winter_interest": ["evergreen foliage", "berries"],
+    "bloom_months": [
+      5
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [
+      "Henry's elfin butterfly"
+    ],
+    "winter_interest": [
+      "evergreen foliage",
+      "berries"
+    ],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Evergreen screen with winter berries. Female plants need a nearby male to fruit."
+    "notes": "Evergreen screen with winter berries. Female plants need a nearby male to fruit.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ilex_opaca_USDA.jpg/960px-Ilex_opaca_USDA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Unknown author, Public domain (Wikimedia Commons)"
   },
   {
     "id": "hydrangea-quercifolia",
@@ -113,17 +204,34 @@
     "scientific": "Hydrangea quercifolia",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 6,
     "width_ft": 8,
-    "bloom_months": [5, 6, 7],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      5,
+      6,
+      7
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
-    "winter_interest": ["peeling bark", "dried flower heads"],
+    "winter_interest": [
+      "peeling bark",
+      "dried flower heads"
+    ],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Peeling bark and red fall leaves. Handles dry shade once established."
+    "notes": "Peeling bark and red fall leaves. Handles dry shade once established.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hydrangea_quercifolia_BhamBotGdn.jpg/960px-Hydrangea_quercifolia_BhamBotGdn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric in SF, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "callicarpa-americana",
@@ -131,17 +239,31 @@
     "scientific": "Callicarpa americana",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 5,
     "width_ft": 5,
-    "bloom_months": [6, 7],
-    "wildlife": ["bees", "birds"],
+    "bloom_months": [
+      6,
+      7
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Vivid purple berries in fall feed birds. Prune hard in late winter to keep it compact."
+    "notes": "Vivid purple berries in fall feed birds. Prune hard in late winter to keep it compact.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Callicarpa_americana_infructescence.jpg/960px-Callicarpa_americana_infructescence.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Alex Abair, CC BY 4.0 (Wikimedia Commons)"
   },
   {
     "id": "itea-virginica",
@@ -149,17 +271,32 @@
     "scientific": "Itea virginica",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part", "shade"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "full",
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 4,
     "width_ft": 6,
-    "bloom_months": [4, 5],
-    "wildlife": ["bees", "butterflies"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Good for rain gardens and wet clay. Red fall color. Spreads by suckers."
+    "notes": "Good for rain gardens and wet clay. Red fall color. Spreads by suckers.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Itea_virginica_flowers_001.JPG/960px-Itea_virginica_flowers_001.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: User:SB_Johnny, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "ilex-glabra",
@@ -167,17 +304,33 @@
     "scientific": "Ilex glabra",
     "type": "shrub",
     "evergreen": true,
-    "sun": ["full", "part"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 6,
     "width_ft": 6,
-    "bloom_months": [5, 6],
-    "wildlife": ["bees", "birds"],
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["evergreen foliage"],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
     "wildlife_value": 3,
     "tidy": 5,
-    "notes": "A tidy evergreen alternative to boxwood. Female plants need a male nearby for berries."
+    "notes": "A tidy evergreen alternative to boxwood. Female plants need a male nearby for berries.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ilex_glabra_251258583.jpg/960px-Ilex_glabra_251258583.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Alex Abair, CC BY 4.0 (Wikimedia Commons)"
   },
   {
     "id": "clethra-alnifolia",
@@ -185,17 +338,31 @@
     "scientific": "Clethra alnifolia",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 5,
     "width_ft": 5,
-    "bloom_months": [7, 8],
-    "wildlife": ["bees", "butterflies"],
+    "bloom_months": [
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Fragrant midsummer flowers. Tolerates wet soil. Compact cultivars are available."
+    "notes": "Fragrant midsummer flowers. Tolerates wet soil. Compact cultivars are available.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Clethra-alnifolia-flowers.JPG/960px-Clethra-alnifolia-flowers.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Sten Porse, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "cephalanthus-occidentalis",
@@ -203,17 +370,34 @@
     "scientific": "Cephalanthus occidentalis",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "wet"
+    ],
     "height_ft": 8,
     "width_ft": 8,
-    "bloom_months": [6, 7, 8],
-    "wildlife": ["bees", "butterflies", "birds"],
+    "bloom_months": [
+      6,
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed heads"],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 4,
     "tidy": 2,
-    "notes": "Needs consistently wet soil. Best for rain gardens, pond edges, and low spots."
+    "notes": "Needs consistently wet soil. Best for rain gardens, pond edges, and low spots.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cephalanthus_occidentalis_occidentalis1.jpg/960px-Cephalanthus_occidentalis_occidentalis1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: The Cosmonaut, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "lindera-benzoin",
@@ -221,17 +405,31 @@
     "scientific": "Lindera benzoin",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 9,
     "width_ft": 9,
-    "bloom_months": [3],
-    "wildlife": ["birds"],
-    "host_for": ["spicebush swallowtail"],
+    "bloom_months": [
+      3
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [
+      "spicebush swallowtail"
+    ],
     "winter_interest": [],
     "wildlife_value": 5,
     "tidy": 3,
-    "notes": "Host plant for the spicebush swallowtail. Yellow fall color and early spring flowers."
+    "notes": "Host plant for the spicebush swallowtail. Yellow fall color and early spring flowers.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/Spicebush_%284506720062%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: Jason Hollinger, CC BY 2.0 (Wikimedia Commons)"
   },
   {
     "id": "rhododendron-canescens",
@@ -239,17 +437,30 @@
     "scientific": "Rhododendron canescens",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["part"],
-    "moisture": ["average"],
+    "sun": [
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 10,
     "width_ft": 8,
-    "bloom_months": [3, 4],
-    "wildlife": ["hummingbirds", "butterflies", "bees"],
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "butterflies",
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 3,
-    "notes": "Fragrant pink spring flowers. Prefers acidic, well-drained soil."
+    "notes": "Fragrant pink spring flowers. Prefers acidic, well-drained soil.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rhododendron_canescens_Arkansas.jpg/960px-Rhododendron_canescens_Arkansas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "kalmia-latifolia",
@@ -257,17 +468,31 @@
     "scientific": "Kalmia latifolia",
     "type": "shrub",
     "evergreen": true,
-    "sun": ["part", "full"],
-    "moisture": ["average"],
+    "sun": [
+      "part",
+      "full"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 8,
     "width_ft": 8,
-    "bloom_months": [5, 6],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
-    "winter_interest": ["evergreen foliage"],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
     "wildlife_value": 3,
     "tidy": 5,
-    "notes": "Showy evergreen. Best on slopes with good drainage and struggles in heavy clay. Toxic if eaten."
+    "notes": "Showy evergreen. Best on slopes with good drainage and struggles in heavy clay. Toxic if eaten.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Kalmia_Latifolia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: Arx Fortis at English Wikipedia, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "calycanthus-floridus",
@@ -275,17 +500,30 @@
     "scientific": "Calycanthus floridus",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part", "shade"],
-    "moisture": ["average"],
+    "sun": [
+      "full",
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 8,
     "width_ft": 8,
-    "bloom_months": [4, 5],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 2,
     "tidy": 3,
-    "notes": "Maroon flowers with a fruity scent. Tolerates shade."
+    "notes": "Maroon flowers with a fruity scent. Tolerates shade.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%28MHNT%29_Calycanthus_floridus_-_Les_Martels%2C_Giroussens_Tarn.jpg/960px-%28MHNT%29_Calycanthus_floridus_-_Les_Martels%2C_Giroussens_Tarn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Didier Descouens, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "echinacea-purpurea",
@@ -293,17 +531,36 @@
     "scientific": "Echinacea purpurea",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 3.5,
     "width_ft": 2,
-    "bloom_months": [6, 7, 8, 9],
-    "wildlife": ["bees", "butterflies", "birds"],
+    "bloom_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed heads"],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Leave the seedheads for finches. Tolerates clay and drought."
+    "notes": "Leave the seedheads for finches. Tolerates clay and drought.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Echinacea_purpurea_Grandview_Prairie.jpg/960px-Echinacea_purpurea_Grandview_Prairie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "rudbeckia-fulgida",
@@ -311,17 +568,35 @@
     "scientific": "Rudbeckia fulgida",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 3,
     "width_ft": 3,
-    "bloom_months": [7, 8, 9, 10],
-    "wildlife": ["bees", "butterflies", "birds"],
+    "bloom_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed heads"],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Long-blooming black-eyed Susan type that spreads into tidy clumps."
+    "notes": "Long-blooming black-eyed Susan type that spreads into tidy clumps.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rudbeckia_fulgida.JPG/960px-Rudbeckia_fulgida.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Jerzy Opioła (Poland), CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "monarda-fistulosa",
@@ -329,17 +604,35 @@
     "scientific": "Monarda fistulosa",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 4,
     "width_ft": 3,
-    "bloom_months": [6, 7, 8],
-    "wildlife": ["bees", "butterflies", "hummingbirds"],
+    "bloom_months": [
+      6,
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "hummingbirds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed heads"],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Can get powdery mildew in humid summers, so give it airflow."
+    "notes": "Can get powdery mildew in humid summers, so give it airflow.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Monarda_fistulosa_Arkansas.jpg/960px-Monarda_fistulosa_Arkansas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "pycnanthemum-muticum",
@@ -347,17 +640,34 @@
     "scientific": "Pycnanthemum muticum",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 3,
     "width_ft": 3,
-    "bloom_months": [7, 8, 9],
-    "wildlife": ["bees", "butterflies"],
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
     "host_for": [],
-    "winter_interest": ["seed heads"],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 5,
     "tidy": 3,
-    "notes": "A pollinator magnet with silvery bracts. Aromatic and spreads by rhizomes."
+    "notes": "A pollinator magnet with silvery bracts. Aromatic and spreads by rhizomes.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pycnanthemum_muticum_heds_and_bracts_001.JPG/960px-Pycnanthemum_muticum_heds_and_bracts_001.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: User:SB_Johnny, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "asclepias-tuberosa",
@@ -365,17 +675,34 @@
     "scientific": "Asclepias tuberosa",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 2,
     "width_ft": 2,
-    "bloom_months": [5, 6, 7, 8],
-    "wildlife": ["bees", "butterflies"],
-    "host_for": ["monarch butterfly"],
+    "bloom_months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "monarch butterfly"
+    ],
     "winter_interest": [],
     "wildlife_value": 5,
     "tidy": 4,
-    "notes": "Needs excellent drainage. Has a taproot, so avoid moving it once planted."
+    "notes": "Needs excellent drainage. Has a taproot, so avoid moving it once planted.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Asclepias_tuberosa_interior.jpg/960px-Asclepias_tuberosa_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "asclepias-incarnata",
@@ -383,17 +710,34 @@
     "scientific": "Asclepias incarnata",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["wet", "average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "wet",
+      "average"
+    ],
     "height_ft": 4,
     "width_ft": 2,
-    "bloom_months": [6, 7, 8],
-    "wildlife": ["bees", "butterflies"],
-    "host_for": ["monarch butterfly"],
+    "bloom_months": [
+      6,
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "monarch butterfly"
+    ],
     "winter_interest": [],
     "wildlife_value": 5,
     "tidy": 3,
-    "notes": "Pink flowers for monarchs. Does well in rain gardens and average garden soil."
+    "notes": "Pink flowers for monarchs. Does well in rain gardens and average garden soil.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/21/Swamp_milkweed_monarch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: The original uploader was Teune at English Wikipedia., CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "aquilegia-canadensis",
@@ -401,17 +745,31 @@
     "scientific": "Aquilegia canadensis",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 2,
     "width_ft": 1,
-    "bloom_months": [4, 5],
-    "wildlife": ["hummingbirds", "bees"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Early hummingbird food. Self-seeds gently and tolerates dry shade."
+    "notes": "Early hummingbird food. Self-seeds gently and tolerates dry shade.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Wild_Columbine.jpg/960px-Wild_Columbine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Ragesoss, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "lobelia-cardinalis",
@@ -419,17 +777,32 @@
     "scientific": "Lobelia cardinalis",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["part", "full"],
-    "moisture": ["wet", "average"],
+    "sun": [
+      "part",
+      "full"
+    ],
+    "moisture": [
+      "wet",
+      "average"
+    ],
     "height_ft": 3,
     "width_ft": 2,
-    "bloom_months": [7, 8, 9],
-    "wildlife": ["hummingbirds", "butterflies"],
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "butterflies"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Brilliant red spikes. Needs consistent moisture. Short-lived but self-seeds."
+    "notes": "Brilliant red spikes. Needs consistent moisture. Short-lived but self-seeds.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Lobelia_cardinalis_-_Cardinal_Flower.jpg/960px-Lobelia_cardinalis_-_Cardinal_Flower.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Barnes, Dr. Thomas G., Public domain (Wikimedia Commons)"
   },
   {
     "id": "coreopsis-lanceolata",
@@ -437,17 +810,32 @@
     "scientific": "Coreopsis lanceolata",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 2,
     "width_ft": 2,
-    "bloom_months": [4, 5, 6],
-    "wildlife": ["bees", "butterflies", "birds"],
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Cheerful and drought tolerant. May be short-lived, and the seeds feed finches."
+    "notes": "Cheerful and drought tolerant. May be short-lived, and the seeds feed finches.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Coreopsis_lanceolata_Sterntaler.JPG/960px-Coreopsis_lanceolata_Sterntaler.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: User:Qwertzy2, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "eutrochium-fistulosum",
@@ -455,17 +843,32 @@
     "scientific": "Eutrochium fistulosum",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["wet", "average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "wet",
+      "average"
+    ],
     "height_ft": 7,
     "width_ft": 4,
-    "bloom_months": [7, 8, 9],
-    "wildlife": ["butterflies", "bees"],
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "butterflies",
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 2,
-    "notes": "Very tall. Best at the back of a border or in a rain garden."
+    "notes": "Very tall. Best at the back of a border or in a rain garden.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Eupatoriumfistulosum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: No machine-readable author provided. Hardyplants assumed (based on copyright..., Public domain (Wikimedia Commons)"
   },
   {
     "id": "solidago-rugosa",
@@ -473,17 +876,37 @@
     "scientific": "Solidago rugosa",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 4,
     "width_ft": 3,
-    "bloom_months": [9, 10, 11],
-    "wildlife": ["bees", "butterflies", "birds"],
-    "host_for": ["many moth caterpillars"],
-    "winter_interest": ["seed heads"],
+    "bloom_months": [
+      9,
+      10,
+      11
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "many moth caterpillars"
+    ],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 5,
     "tidy": 3,
-    "notes": "Insect-pollinated, so it isn't the main cause of fall hay fever. Can spread, so cut back in spring."
+    "notes": "Insect-pollinated, so it isn't the main cause of fall hay fever. Can spread, so cut back in spring.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Solidago_rugosa_var_aspera.jpg/960px-Solidago_rugosa_var_aspera.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Mason Brock (Masebrock), Public domain (Wikimedia Commons)"
   },
   {
     "id": "symphyotrichum-georgianum",
@@ -491,17 +914,31 @@
     "scientific": "Symphyotrichum georgianum",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 2,
     "width_ft": 2,
-    "bloom_months": [10, 11],
-    "wildlife": ["bees", "butterflies"],
+    "bloom_months": [
+      10,
+      11
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Late-season nectar when little else is blooming."
+    "notes": "Late-season nectar when little else is blooming.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Symphyotrichum_georgianum%2C_Georgia_aster%2C_earlier_bloom.JPG/960px-Symphyotrichum_georgianum%2C_Georgia_aster%2C_earlier_bloom.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Biosthmors, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "zizia-aurea",
@@ -509,13 +946,26 @@
     "scientific": "Zizia aurea",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["part", "full"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "part",
+      "full"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 2.5,
     "width_ft": 2,
-    "bloom_months": [4, 5],
-    "wildlife": ["bees"],
-    "host_for": ["black swallowtail"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [
+      "black swallowtail"
+    ],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
@@ -527,17 +977,30 @@
     "scientific": "Phlox divaricata",
     "type": "perennial",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 1,
     "width_ft": 1,
-    "bloom_months": [4, 5],
-    "wildlife": ["butterflies", "bees"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "butterflies",
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "Fragrant blue spring flowers under trees."
+    "notes": "Fragrant blue spring flowers under trees.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Phlox_divaricata_Ohio_2016.JPG/960px-Phlox_divaricata_Ohio_2016.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Wilson44691, CC0 (Wikimedia Commons)"
   },
   {
     "id": "tiarella-cordifolia",
@@ -545,17 +1008,29 @@
     "scientific": "Tiarella cordifolia",
     "type": "groundcover",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 1,
     "width_ft": 1.5,
-    "bloom_months": [4, 5],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 2,
     "tidy": 5,
-    "notes": "Neat, low foliage with white spring flower spikes. Great under trees."
+    "notes": "Neat, low foliage with white spring flower spikes. Great under trees.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Heartleaved_foamflower_%28Tiarella_cordifolia%29.jpg/960px-Heartleaved_foamflower_%28Tiarella_cordifolia%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Wasrts, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "chrysogonum-virginianum",
@@ -563,12 +1038,23 @@
     "scientific": "Chrysogonum virginianum",
     "type": "groundcover",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 0.5,
     "width_ft": 1.5,
-    "bloom_months": [4, 5, 6],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 2,
@@ -581,17 +1067,29 @@
     "scientific": "Hexastylis arifolia",
     "type": "groundcover",
     "evergreen": true,
-    "sun": ["shade", "part"],
-    "moisture": ["average"],
+    "sun": [
+      "shade",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 0.5,
     "width_ft": 1,
-    "bloom_months": [3, 4],
+    "bloom_months": [
+      3,
+      4
+    ],
     "wildlife": [],
     "host_for": [],
-    "winter_interest": ["evergreen foliage"],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
     "wildlife_value": 2,
     "tidy": 5,
-    "notes": "Evergreen, mottled leaves. The flowers hide at soil level."
+    "notes": "Evergreen, mottled leaves. The flowers hide at soil level.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Asarum_arifolium_-_Turner_Brockman_-_697168039.jpeg/960px-Asarum_arifolium_-_Turner_Brockman_-_697168039.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Turner Brockman, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "polystichum-acrostichoides",
@@ -599,17 +1097,27 @@
     "scientific": "Polystichum acrostichoides",
     "type": "fern",
     "evergreen": true,
-    "sun": ["part", "shade"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 2,
     "width_ft": 2,
     "bloom_months": [],
     "wildlife": [],
     "host_for": [],
-    "winter_interest": ["evergreen foliage"],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
     "wildlife_value": 2,
     "tidy": 5,
-    "notes": "Evergreen fern that handles dry shade and slopes. Very low maintenance."
+    "notes": "Evergreen fern that handles dry shade and slopes. Very low maintenance.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Christmas_fern.jpg/960px-Christmas_fern.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Wasp32, CC BY 4.0 (Wikimedia Commons)"
   },
   {
     "id": "schizachyrium-scoparium",
@@ -617,17 +1125,35 @@
     "scientific": "Schizachyrium scoparium",
     "type": "grass",
     "evergreen": false,
-    "sun": ["full"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 3,
     "width_ft": 1.5,
-    "bloom_months": [8, 9, 10],
-    "wildlife": ["birds"],
-    "host_for": ["skipper butterflies"],
-    "winter_interest": ["bronze foliage", "seed heads"],
+    "bloom_months": [
+      8,
+      9,
+      10
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [
+      "skipper butterflies"
+    ],
+    "winter_interest": [
+      "bronze foliage",
+      "seed heads"
+    ],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Copper fall color. Leave it standing through winter for cover and seeds."
+    "notes": "Copper fall color. Leave it standing through winter for cover and seeds.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/45/Andropogon_scoparius.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: Unknown author, Public domain (Wikimedia Commons)"
   },
   {
     "id": "muhlenbergia-capillaris",
@@ -635,17 +1161,31 @@
     "scientific": "Muhlenbergia capillaris",
     "type": "grass",
     "evergreen": false,
-    "sun": ["full"],
-    "moisture": ["dry", "average"],
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
     "height_ft": 3,
     "width_ft": 3,
-    "bloom_months": [10, 11],
-    "wildlife": ["birds"],
+    "bloom_months": [
+      10,
+      11
+    ],
+    "wildlife": [
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed plumes"],
+    "winter_interest": [
+      "seed plumes"
+    ],
     "wildlife_value": 3,
     "tidy": 5,
-    "notes": "Pink fall plumes. Cut back in late winter."
+    "notes": "Pink fall plumes. Cut back in late winter.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2026-10-15_16_48_00_Pink_Muhly_Grass_along_Tina_Drive_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-2026-10-15_16_48_00_Pink_Muhly_Grass_along_Tina_Drive_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Famartin, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "chasmanthium-latifolium",
@@ -653,17 +1193,34 @@
     "scientific": "Chasmanthium latifolium",
     "type": "grass",
     "evergreen": false,
-    "sun": ["part", "shade"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 3,
     "width_ft": 2,
-    "bloom_months": [6, 7, 8, 9],
-    "wildlife": ["birds"],
+    "bloom_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["seed heads"],
+    "winter_interest": [
+      "seed heads"
+    ],
     "wildlife_value": 3,
     "tidy": 4,
-    "notes": "One of the few native grasses for shade. Can self-seed aggressively."
+    "notes": "One of the few native grasses for shade. Can self-seed aggressively.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Chasmanthium_latifolium_Boyle_Park.jpg/960px-Chasmanthium_latifolium_Boyle_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric in SF, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "panicum-virgatum",
@@ -671,17 +1228,37 @@
     "scientific": "Panicum virgatum",
     "type": "grass",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["dry", "average", "wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average",
+      "wet"
+    ],
     "height_ft": 5,
     "width_ft": 3,
-    "bloom_months": [8, 9, 10],
-    "wildlife": ["birds"],
-    "host_for": ["skipper butterflies"],
-    "winter_interest": ["standing stems", "seed heads"],
+    "bloom_months": [
+      8,
+      9,
+      10
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [
+      "skipper butterflies"
+    ],
+    "winter_interest": [
+      "standing stems",
+      "seed heads"
+    ],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Tough and adaptable. Upright cultivars stay tidier than the straight species."
+    "notes": "Tough and adaptable. Upright cultivars stay tidier than the straight species.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Panicum_virgatum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: Warren Gretz, DOE/NREL, Public domain (Wikimedia Commons)"
   },
   {
     "id": "gelsemium-sempervirens",
@@ -689,17 +1266,33 @@
     "scientific": "Gelsemium sempervirens",
     "type": "vine",
     "evergreen": true,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 15,
     "width_ft": 4,
-    "bloom_months": [2, 3, 4],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      2,
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
-    "winter_interest": ["evergreen foliage"],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
     "wildlife_value": 3,
     "tidy": 3,
-    "notes": "Fragrant yellow flowers in late winter. Needs a trellis. All parts are toxic."
+    "notes": "Fragrant yellow flowers in late winter. Needs a trellis. All parts are toxic.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gelsemium_sempervirens3.jpg/960px-Gelsemium_sempervirens3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: KENPEI, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "lonicera-sempervirens",
@@ -707,17 +1300,35 @@
     "scientific": "Lonicera sempervirens",
     "type": "vine",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 12,
     "width_ft": 4,
-    "bloom_months": [4, 5, 6, 9],
-    "wildlife": ["hummingbirds", "bees"],
-    "host_for": ["snowberry clearwing moth"],
+    "bloom_months": [
+      4,
+      5,
+      6,
+      9
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "bees"
+    ],
+    "host_for": [
+      "snowberry clearwing moth"
+    ],
     "winter_interest": [],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Not the invasive Japanese honeysuckle. Ask for Lonicera sempervirens by name."
+    "notes": "Not the invasive Japanese honeysuckle. Ask for Lonicera sempervirens by name.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lonicera_sempervirens_2.jpg/960px-Lonicera_sempervirens_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Eric Hunt, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "acer-leucoderme",
@@ -725,14 +1336,30 @@
     "scientific": "Acer leucoderme",
     "type": "tree",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "dry"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "dry"
+    ],
     "height_ft": 25,
     "width_ft": 20,
-    "bloom_months": [3, 4],
-    "wildlife": ["bees", "birds"],
-    "host_for": ["many moth caterpillars"],
-    "winter_interest": ["pale bark"],
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [
+      "many moth caterpillars"
+    ],
+    "winter_interest": [
+      "pale bark"
+    ],
     "wildlife_value": 4,
     "tidy": 4,
     "notes": "Small understory maple with pale bark and orange-red fall color. More drought tolerant than most maples and a good fit for smaller yards."
@@ -743,17 +1370,33 @@
     "scientific": "Ilex verticillata",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 8,
     "width_ft": 8,
-    "bloom_months": [5, 6],
-    "wildlife": ["bees", "birds"],
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
     "host_for": [],
-    "winter_interest": ["berries"],
+    "winter_interest": [
+      "berries"
+    ],
     "wildlife_value": 4,
     "tidy": 3,
-    "notes": "Deciduous holly with bright red berries that last into winter. Plant a male nearby, because only female plants make berries. Tolerates wet clay."
+    "notes": "Deciduous holly with bright red berries that last into winter. Plant a male nearby, because only female plants make berries. Tolerates wet clay.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ilex_verticillata_fruits_and_foliage_1.JPG/960px-Ilex_verticillata_fruits_and_foliage_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: User:SB_Johnny, CC BY-SA 3.0 (Wikimedia Commons)"
   },
   {
     "id": "fothergilla-gardenii",
@@ -761,17 +1404,30 @@
     "scientific": "Fothergilla gardenii",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["full", "part"],
-    "moisture": ["average", "wet"],
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
     "height_ft": 3,
     "width_ft": 3,
-    "bloom_months": [3, 4],
-    "wildlife": ["bees"],
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 5,
-    "notes": "Compact shrub with honey-scented white bottlebrush flowers in early spring and bright orange-red fall color. Prefers acidic soil."
+    "notes": "Compact shrub with honey-scented white bottlebrush flowers in early spring and bright orange-red fall color. Prefers acidic soil.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fothergilla_gardenii_Flowers_and_Foliage.jpg/960px-Fothergilla_gardenii_Flowers_and_Foliage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Lyonothamnus, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "rhododendron-calendulaceum",
@@ -779,16 +1435,31 @@
     "scientific": "Rhododendron calendulaceum",
     "type": "shrub",
     "evergreen": false,
-    "sun": ["part", "full"],
-    "moisture": ["average"],
+    "sun": [
+      "part",
+      "full"
+    ],
+    "moisture": [
+      "average"
+    ],
     "height_ft": 8,
     "width_ft": 8,
-    "bloom_months": [4, 5, 6],
-    "wildlife": ["hummingbirds", "butterflies", "bees"],
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "butterflies",
+      "bees"
+    ],
     "host_for": [],
     "winter_interest": [],
     "wildlife_value": 3,
     "tidy": 3,
-    "notes": "Native to north Georgia and the southern Appalachians, with fiery orange to red flowers in late spring. Needs acidic, well-drained soil and does best with some afternoon shade. May struggle in heavy Atlanta clay or heat."
+    "notes": "Native to north Georgia and the southern Appalachians, with fiery orange to red flowers in late spring. Needs acidic, well-drained soil and does best with some afternoon shade. May struggle in heavy Atlanta clay or heat.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rhododendron_calendulaceum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_credit": "Photo: User:Arx Fortis, CC BY 2.5 (Wikimedia Commons)"
   }
 ]
