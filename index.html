@@ -5,13 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Atlanta Native Plant Picker</title>
   <meta name="description" content="Find native plants for your Atlanta-area yard by sun, soil moisture, and space, with a bloom calendar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header hero">
     <div class="wrap">
       <h1>Atlanta Native Plant Picker</h1>
       <p class="lead">Describe your yard and get native plants for the Georgia Piedmont that suit it, plus a bloom calendar showing what's flowering when.</p>
+      <figure class="ribbon-fig">
+        <ol class="ribbon" id="bloom-ribbon"></ol>
+        <figcaption id="ribbon-caption"></figcaption>
+      </figure>
     </div>
   </header>
 
@@ -31,7 +38,7 @@
             <label for="sun">How much sun?</label>
             <select id="sun" name="sun">
               <option value="full">Full sun (6+ hours)</option>
-              <option value="part" selected>Part sun / part shade (3 to 6 hours)</option>
+              <option value="part" selected>Part sun (3 to 6 hours)</option>
               <option value="shade">Shade (under 3 hours)</option>
             </select>
           </div>
@@ -48,9 +55,9 @@
           <div class="field">
             <label for="space">How much room?</label>
             <select id="space" name="space">
-              <option value="small">Small bed (up to ~3 ft wide plants)</option>
-              <option value="medium" selected>Border or corner (up to ~8 ft wide)</option>
-              <option value="large">Open yard (anything, including trees)</option>
+              <option value="small">Small bed (up to ~3 ft wide)</option>
+              <option value="medium" selected>Border (up to ~8 ft wide)</option>
+              <option value="large">Open yard (room for trees)</option>
             </select>
           </div>
         </div>
@@ -163,10 +170,10 @@
     <section class="card about" id="about">
       <details>
         <summary>About this site</summary>
-        <p>This is my free hobby project that helps people in the Atlanta area choose native plants for their yards. The code is on<a href="https://github.com/wisteriabear/atlanta-native-plants" target="_blank" rel="noopener">GitHub</a>.</p>
-        <p><strong>Plant Data.</strong> I hope to add more Georgia Piedmont natives over time. Sun, moisture, and size are general guidelines for the results. The wildlife and tidiness ratings are just judgements. The list hasn't been checked by an offical expert, so please double-check a plant.</p>
-        <p><strong>Avoid and swap.</strong> Utilized Trees Atlanta and the UGA Extension to form the list and swaps. Each card says which swaps come from a source and which are more of opinions.</p>
-        <p><strong>Photos.</strong> Photos come from Wikipedia and Wikimedia Commons under open licenses. The credits are under. Some plants don't have a photo yet.</p>
+        <p>This is a free hobby project that helps people in the Atlanta area choose native plants for their yards. It's open source, and the code and plant data are on <a href="https://github.com/wisteriabear/atlanta-native-plants" target="_blank" rel="noopener">GitHub</a>.</p>
+        <p><strong>The plant list.</strong> It's a starter set of natives for the Georgia Piedmont. Sun, moisture, and size are general guidelines, and the wildlife and tidiness ratings are editorial judgments, not measurements. The list hasn't been reviewed by a botanist yet, so please double-check a plant with a local native nursery or your county Extension office before you buy.</p>
+        <p><strong>Avoid and swap.</strong> The list of invasive plants comes from Trees Atlanta, and the Callery pear swaps come from UGA Extension. Each card says which swaps come from a source and which are this site's own ideas.</p>
+        <p><strong>Photos.</strong> Photos come from Wikipedia and Wikimedia Commons under open licenses, with credit shown under each one. Some plants don't have a photo yet.</p>
         <p><strong>Found a mistake?</strong> <a href="https://github.com/wisteriabear/atlanta-native-plants/issues/new?title=Correction%3A%20&amp;body=Plant%3A%20%0A%0AWhat%20is%20wrong%3A%20%0A%0ASource%20or%20link%20(if%20you%20have%20one)%3A%20" target="_blank" rel="noopener">Report a correction</a>. It opens a short form on GitHub and needs a free GitHub account.</p>
       </details>
     </section>
