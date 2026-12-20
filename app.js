@@ -15,6 +15,8 @@ const TYPE_LABELS = {
 };
 const STORAGE_KEY = "atlanta-native-plants:saved";
 const MAX_RESULTS = 15;
+// Season for each month, January first. Used to color bloom cells.
+const SEASONS = ["winter", "winter", "spring", "spring", "spring", "summer", "summer", "summer", "fall", "fall", "fall", "winter"];
 
 let plants = [];
 let ranked = [];
@@ -146,7 +148,7 @@ function renderCalendar(container, list, emptyMessage) {
       const on = p.bloom_months.includes(i + 1);
       grid.append(
         el("div", {
-          class: on ? "cell on" : "cell",
+          class: on ? `cell on s-${SEASONS[i]}` : "cell",
           title: on ? `${p.common} blooms in ${m}` : "",
         })
       );
@@ -171,6 +173,15 @@ function renderCalendar(container, list, emptyMessage) {
   );
 }
 
+// A thin twelve-month strip: colored months are when the plant blooms.
+function bloomStrip(p) {
+  return el(
+    "div",
+    { class: "bloom-strip", role: "img", "aria-label": `Blooms: ${monthText(p.bloom_months)}` },
+    MONTHS.map((_, i) => el("span", { class: p.bloom_months.includes(i + 1) ? `on s-${SEASONS[i]}` : "" }))
+  );
+}
+
 function plantCard(p) {
   const isSaved = saved.includes(p.id);
   const facts = [
@@ -184,6 +195,7 @@ function plantCard(p) {
   return el(
     "article",
     { class: "plant" },
+    bloomStrip(p),
     p.photo ? el("img", { src: p.photo, alt: p.common, loading: "lazy" }) : null,
     p.photo && p.photo_credit ? el("p", { class: "credit" }, p.photo_credit) : null,
     el("h3", {}, p.common),
@@ -463,6 +475,50 @@ function renderCatalog() {
   rows.forEach((p) => body.append(catalogRow(p)));
 }
 
+/* ---------- hero bloom ribbon ---------- */
+
+function renderRibbon() {
+  const ribbon = $("bloom-ribbon");
+  if (!ribbon) return;
+  clear(ribbon);
+
+  // Prefer plants that feed pollinators, since those are the blooms people go looking for.
+  const feedsPollinators = (p) => p.wildlife.some((w) => ["bees", "butterflies", "hummingbirds"].includes(w));
+
+  const featured = new Set();
+
+  MONTHS.forEach((name, i) => {
+    const inBloom = plants
+      .filter((p) => p.bloom_months.includes(i + 1))
+      .sort(
+        (a, b) =>
+          Number(feedsPollinators(b)) - Number(feedsPollinators(a)) ||
+          b.wildlife_value - a.wildlife_value ||
+          a.common.localeCompare(b.common)
+      );
+    // Vary the names across months: take the best pollinator plant not already featured.
+    const fresh = inBloom.find((p) => feedsPollinators(p) && !featured.has(p.id));
+    const standout = fresh || inBloom[0];
+    if (standout) featured.add(standout.id);
+
+    ribbon.append(
+      el(
+        "li",
+        { class: `rib s-${SEASONS[i]}` },
+        el("span", { class: "rib-n" }, inBloom.length || ""),
+        el("span", { class: "rib-bar", style: `--n:${inBloom.length}` }),
+        el("span", { class: "rib-month" }, name),
+        el("span", { class: "rib-plant" }, standout ? standout.common : "Quiet month")
+      )
+    );
+  });
+
+  $("ribbon-caption").textContent =
+    `Native plants in bloom each month, from the ${plants.length} in this catalog. ` +
+    "Taller bars mean more plants flowering, and the name is a pollinator favorite for that month. " +
+    "Winter is quiet, so look for berries, bark, and evergreens.";
+}
+
 /* ---------- avoid and swap ---------- */
 
 function goToCatalog(plant) {
@@ -538,6 +594,7 @@ async function init() {
     $("cat-count").textContent = "The plant list couldn't be loaded.";
     return;
   }
+  renderRibbon();
   renderSaved();
   setupCatalog();
   renderCatalog();
