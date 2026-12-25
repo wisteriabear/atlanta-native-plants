@@ -1362,7 +1362,9 @@
     ],
     "wildlife_value": 4,
     "tidy": 4,
-    "notes": "Small understory maple with pale bark and orange-red fall color. More drought tolerant than most maples and a good fit for smaller yards."
+    "notes": "Small understory maple with pale bark and orange-red fall color. More drought tolerant than most maples and a good fit for smaller yards.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Acer_leucoderme_%286351476580%29.jpg/960px-Acer_leucoderme_%286351476580%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: scott.zona, CC BY 2.0 (Wikimedia Commons)"
   },
   {
     "id": "ilex-verticillata",
@@ -1461,5 +1463,243 @@
     "notes": "Native to north Georgia and the southern Appalachians, with fiery orange to red flowers in late spring. Needs acidic, well-drained soil and does best with some afternoon shade. May struggle in heavy Atlanta clay or heat.",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rhododendron_calendulaceum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "photo_credit": "Photo: User:Arx Fortis, CC BY 2.5 (Wikimedia Commons)"
+  },
+  {
+    "id": "euonymus-americanus",
+    "common": "Hearts-a-bustin'",
+    "scientific": "Euonymus americanus",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 5,
+    "width_ft": 5,
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 3,
+    "notes": "Small, quiet flowers, then bumpy red capsules that split open in fall to show red seeds, plus red fall color. Birds and small mammals eat the seeds. Deer browse it heavily, so it may need protection. Spreads slowly by suckers. All parts are mildly poisonous if eaten.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Euonymus_americanus.jpg/960px-Euonymus_americanus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Wasrts, CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+    "id": "hamamelis-virginiana",
+    "common": "American witch hazel",
+    "scientific": "Hamamelis virginiana",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 20,
+    "width_ft": 18,
+    "bloom_months": [
+      10,
+      11,
+      12
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [
+      "witch hazel dagger moth"
+    ],
+    "winter_interest": [
+      "late flowers"
+    ],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Spidery yellow flowers open in fall and last into December, when almost nothing else blooms. Moths pollinate it, and the leaves turn gold. A large, multi-stemmed shrub or small tree, so give it room. Likes moist, acidic soil and does not tolerate drought.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hamamelis_virginiana_FlowersLeaves_BotGardBln0906.JPG/960px-Hamamelis_virginiana_FlowersLeaves_BotGardBln0906.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Unknown author, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+    "id": "ampelaster-carolinianus",
+    "common": "Climbing aster",
+    "scientific": "Ampelaster carolinianus",
+    "type": "vine",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 10,
+    "width_ft": 4,
+    "bloom_months": [
+      9,
+      10,
+      11
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "pearl crescent"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 2,
+    "notes": "A sprawling scrambler that climbs a fence or trellis to over 10 feet and covers itself in pink-lavender daisies in fall. Grows fast and may need dividing or cutting back. Standing water can harm it. Songbirds eat the seeds.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ampelaster_carolinianus_%289099847231%29.jpg/960px-Ampelaster_carolinianus_%289099847231%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Everglades NPS from Homestead, Florida, United States, Public domain (Wikimedia Commons)"
+  },
+  {
+    "id": "gentiana-saponaria",
+    "common": "Soapwort gentian",
+    "scientific": "Gentiana saponaria",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 1.5,
+    "width_ft": 1.5,
+    "bloom_months": [
+      9,
+      10,
+      11
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "Blue-lilac flowers in fall that stay half closed, like buds. Deer resistant. Likes moist soil but needs good drainage, since poorly drained soil can cause root rot.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Gentiana_saponaria_001.jpg/960px-Gentiana_saponaria_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Chris Hartman from Boston, Massachusetts, United States, CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+    "id": "hepatica-americana",
+    "common": "Round-lobed hepatica",
+    "scientific": "Hepatica americana",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 0.5,
+    "width_ft": 0.5,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [
+      "persistent leaves"
+    ],
+    "wildlife_value": 3,
+    "tidy": 5,
+    "notes": "Tiny early-spring flowers in white, blue, or lavender above three-lobed leaves that last through winter. Needs consistently moist, well-drained, organically rich, acidic soil in part to full shade. Few pests or diseases.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Anemone_americana_5445458.jpg/960px-Anemone_americana_5445458.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Rob Routledge, Sault College, Bugwood.org, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+    "id": "erythronium-umbilicatum",
+    "common": "Dimpled trout lily",
+    "scientific": "Erythronium umbilicatum",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 0.5,
+    "width_ft": 0.5,
+    "bloom_months": [
+      2,
+      3
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "Nodding yellow flowers, streaked brownish-purple outside, over mottled leaves in late winter. A spring ephemeral, so the leaves die back by early summer. Plant it among ferns or other plants that fill in afterward. Slowly forms colonies from small bulbs, and ants help spread the seed. Likes rich, moist woodland soil.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Trout_lily_pair_square.jpg/960px-Trout_lily_pair_square.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Dcrjsr, CC BY 3.0 (Wikimedia Commons)"
+  },
+  {
+    "id": "ilex-vomitoria",
+    "common": "Yaupon holly",
+    "scientific": "Ilex vomitoria",
+    "type": "shrub",
+    "evergreen": true,
+    "sun": [
+      "full",
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "dry",
+      "average",
+      "wet"
+    ],
+    "height_ft": 15,
+    "width_ft": 10,
+    "bloom_months": [
+      3,
+      4,
+      5
+    ],
+    "wildlife": [
+      "birds",
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "Henry's elfin",
+      "holly azure"
+    ],
+    "winter_interest": [
+      "evergreen foliage",
+      "berries"
+    ],
+    "wildlife_value": 4,
+    "tidy": 4,
+    "notes": "Tough evergreen holly that handles drought, wet spots, sun, or shade, with red berries on female plants. Deer resistant. Spreads by suckers into thickets unless they are removed. The berries are poisonous to people, and the plant burns easily, so keep it away from the house. Dwarf and weeping cultivars stay much smaller than the species.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ilex_vomitoria.jpg/960px-Ilex_vomitoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_credit": "Photo: Luteus, CC BY 3.0 (Wikimedia Commons)"
   }
 ]
