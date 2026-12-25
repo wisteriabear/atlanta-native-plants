@@ -7,19 +7,19 @@
   <meta name="description" content="Find native plants for your Atlanta-area yard by sun, soil moisture, and space, with a bloom calendar.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header hero">
+  <header class="site-header">
     <div class="wrap">
       <h1>Atlanta Native Plant Picker</h1>
       <p class="lead">Describe your yard and get native plants for the Georgia Piedmont that suit it, plus a bloom calendar showing what's flowering when.</p>
-      <figure class="ribbon-fig">
-        <ol class="ribbon" id="bloom-ribbon"></ol>
-        <figcaption id="ribbon-caption"></figcaption>
-      </figure>
     </div>
+    <section class="wrap showcase" id="showcase" aria-labelledby="showcase-title" hidden>
+      <h2 id="showcase-title"></h2>
+      <ul class="showcase-grid" id="showcase-grid"></ul>
+    </section>
   </header>
 
   <main class="wrap">

@@ -2,17 +2,17 @@
   color-scheme: light dark;
 
   /* Paper and ink: a cool lichen gray-green rather than cream */
-  --paper: #edf0e8;
-  --surface: #f8faf4;
-  --ink: #14231b;
-  --muted: #4b5d53;
-  --rule: #c5d0c0;
-  --tag: #dde6d7;
-  --cell-empty: #d9e1d3;
+  --paper: #f5f5f2;
+  --surface: #ffffff;
+  --ink: #1d231f;
+  --muted: #5a625c;
+  --rule: #dcdcd6;
+  --tag: #ecece7;
+  --cell-empty: #e3e3dd;
 
-  --accent: #1b5a3b;
-  --gold: #e3a617;
-  --gold-ink: #14231b;
+  --accent: #2d5a3f;
+  --gold: #2d5a3f;
+  --gold-ink: #ffffff;
   --clay: #8f3b2b; /* Piedmont red clay: used only where something is a warning */
 
   /* Bloom seasons, taken from real flowers: aster, redbud, coneflower, goldenrod-blue winter sky */
@@ -28,31 +28,23 @@
   --c3-ink: #ffffff;
   --c4-ink: #ffffff;
 
-  /* Hero (always dark) */
-  --hero-bg: #123524;
-  --hero-ink: #f1f5ec;
-  --hero-muted: #b9cbbf;
-  --hero-rule: rgba(241, 245, 236, 0.35);
-  --hs-winter: #86abd0;
-  --hs-spring: #ec6fa8;
-  --hs-summer: #f2b93b;
-  --hs-fall: #a392e6;
-
-  --display: "Bricolage Grotesque", "Avenir Next", "Trebuchet MS", system-ui, sans-serif;
+  --display: "Source Serif 4", Georgia, "Times New Roman", serif;
   --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0d1912;
-    --surface: #13241a;
-    --ink: #e6efe3;
-    --muted: #a8bbaf;
-    --rule: #2b4033;
-    --tag: #1f3427;
-    --cell-empty: #223629;
+    --paper: #151816;
+    --surface: #1d211e;
+    --ink: #e9ece8;
+    --muted: #a6aea8;
+    --rule: #323833;
+    --tag: #2a2f2b;
+    --cell-empty: #2d332e;
 
     --accent: #8fd19e;
+    --gold: #8fd19e;
+    --gold-ink: #10200f;
     --clay: #e58a74;
 
     --winter: #7fa5c9;
@@ -66,7 +58,6 @@
     --c4: #8cd29a;
     --c4-ink: #0d1912;
 
-    --hero-bg: #0a2216;
   }
 }
 
@@ -87,50 +78,33 @@ a { color: var(--accent); }
 
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
 
-/* ---------- hero with bloom ribbon ---------- */
+/* ---------- header ---------- */
 
-.hero { background: var(--hero-bg); color: var(--hero-ink); padding: 48px 0 28px; }
-.hero h1 {
-  margin: 0 0 12px;
-  font-size: clamp(2.25rem, 6vw, 3.75rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  line-height: 1.04;
-  max-width: 14ch;
-}
-.lead { margin: 0; color: var(--hero-muted); max-width: 52ch; font-size: 1.15rem; }
+.site-header { padding: 36px 0 8px; }
+.site-header h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: -0.01em; }
+.lead { margin: 0; color: var(--muted); max-width: 60ch; }
 
-.ribbon-fig { margin: 36px 0 0; }
-.ribbon {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 6px;
-  align-items: end;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.rib { display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; }
-.rib.s-winter { --s: var(--hs-winter); }
-.rib.s-spring { --s: var(--hs-spring); }
-.rib.s-summer { --s: var(--hs-summer); }
-.rib.s-fall { --s: var(--hs-fall); }
-.rib-n { font-family: var(--display); font-weight: 700; font-size: 0.95rem; min-height: 1.4em; }
-.rib-bar { display: block; height: calc(var(--n) * 7px + 4px); background: var(--s); border-radius: 3px 3px 0 0; }
-.rib-month { font-family: var(--display); font-weight: 700; padding-top: 6px; border-top: 2px solid var(--hero-rule); }
-.rib-plant { font-size: 0.8rem; line-height: 1.3; color: var(--hero-muted); height: 5.4em; overflow-wrap: anywhere; }
-.ribbon-fig figcaption { margin-top: 14px; font-size: 0.9rem; color: var(--hero-muted); max-width: 70ch; }
+.showcase { margin-top: 28px; }
+.showcase h2 { margin: 0 0 12px; font-size: 1.15rem; font-weight: 600; }
+.showcase-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
+.showcase-grid li { display: flex; flex-direction: column; min-width: 0; }
+.showcase-grid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: var(--tag); }
+.show-name { background: none; border: 0; padding: 0; margin-top: 8px; text-align: left; font-family: var(--display); font-size: 1.05rem; font-weight: 600; color: var(--ink); cursor: pointer; }
+.show-name:hover { text-decoration: underline; }
+.show-name:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.show-sci { font-style: italic; font-size: 0.9rem; color: var(--muted); }
+.showcase .credit { font-size: 0.72rem; color: var(--muted); margin-top: 2px; overflow-wrap: anywhere; }
 
 /* ---------- cards, forms, buttons ---------- */
 
 .card {
   background: var(--surface);
   border: 1px solid var(--rule);
-  border-radius: 8px;
+  border-radius: 4px;
   padding: 24px;
   margin: 24px 0;
 }
-.card h2 { margin-top: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
+.card h2 { margin-top: 0; font-size: 1.5rem; font-weight: 600; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
 .field label { display: block; font-weight: 700; margin-bottom: 4px; }
@@ -200,11 +174,11 @@ input[type="checkbox"] { accent-color: var(--accent); width: 1.1rem; height: 1.1
 .picks { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 18px; padding: 0; list-style: none; }
 .picks li { background: var(--tag); border-radius: 999px; padding: 4px 14px; font-size: 0.95rem; }
 
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
 .plant {
   position: relative;
   border: 1px solid var(--rule);
-  border-radius: 8px;
+  border-radius: 4px;
   padding: 16px;
   background: var(--surface);
   display: flex;
@@ -212,10 +186,10 @@ input[type="checkbox"] { accent-color: var(--accent); width: 1.1rem; height: 1.1
   gap: 8px;
   overflow: hidden;
 }
-.plant h3 { margin: 0; font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
+.plant h3 { margin: 0; font-size: 1.3rem; font-weight: 600; }
 .plant .sci { font-style: italic; color: var(--muted); margin: 0; }
-.plant img { width: 100%; height: 170px; object-fit: cover; border-radius: 6px; }
-.plant .credit { font-size: 0.75rem; color: var(--muted); margin: -4px 0 0; }
+.plant img { width: calc(100% + 32px); margin: -16px -16px 0; height: 240px; object-fit: cover; background: var(--tag); }
+.plant .credit { font-size: 0.72rem; color: var(--muted); margin: -2px 0 4px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
 .tags li { background: var(--tag); border-radius: 4px; padding: 2px 9px; font-size: 0.82rem; }
 .facts { margin: 0; font-size: 0.95rem; }
@@ -224,14 +198,6 @@ input[type="checkbox"] { accent-color: var(--accent); width: 1.1rem; height: 1.1
 .facts div { margin-bottom: 2px; }
 .plant .btn { margin-top: auto; align-self: flex-start; }
 
-/* Twelve-month bloom strip along the top edge of each card */
-.bloom-strip { display: flex; gap: 2px; height: 10px; margin: -16px -16px 6px; }
-.bloom-strip span { flex: 1; background: var(--cell-empty); }
-
-.cell.on.s-winter, .bloom-strip .on.s-winter { background: var(--winter); }
-.cell.on.s-spring, .bloom-strip .on.s-spring { background: var(--spring); }
-.cell.on.s-summer, .bloom-strip .on.s-summer { background: var(--summer); }
-.cell.on.s-fall, .bloom-strip .on.s-fall { background: var(--fall); }
 
 /* ---------- bloom calendar ---------- */
 
@@ -273,7 +239,7 @@ table.catalog { border-collapse: collapse; width: 100%; min-width: 72rem; font-s
 /* ---------- avoid and swap ---------- */
 
 .avoid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin: 18px 0; }
-.plant.avoid { border-top: 5px solid var(--clay); padding-top: 14px; }
+.plant.avoid { border-top: 3px solid var(--clay); }
 .plant.avoid p { margin: 0; }
 .plant.avoid .label { font-size: 0.85rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
@@ -294,9 +260,8 @@ button.chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2p
 /* ---------- small screens ---------- */
 
 @media (max-width: 720px) {
-  .hero { padding: 32px 0 24px; }
-  .ribbon { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 8px; }
-  .rib-bar { height: calc(var(--n) * 4px + 3px); }
+  .showcase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plant img { height: 210px; }
   .card { padding: 18px; }
   .tabs { gap: 4px 20px; }
 }
