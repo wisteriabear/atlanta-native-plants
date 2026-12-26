@@ -1701,5 +1701,941 @@
     "notes": "Tough evergreen holly that handles drought, wet spots, sun, or shade, with red berries on female plants. Deer resistant. Spreads by suckers into thickets unless they are removed. The berries are poisonous to people, and the plant burns easily, so keep it away from the house. Dwarf and weeping cultivars stay much smaller than the species.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ilex_vomitoria.jpg/960px-Ilex_vomitoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "photo_credit": "Photo: Luteus, CC BY 3.0 (Wikimedia Commons)"
+  },
+  {
+    "id": "prunus-angustifolia",
+    "common": "Chickasaw plum",
+    "scientific": "Prunus angustifolia",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 12,
+    "width_ft": 12,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "eastern tiger swallowtail",
+      "spring azure",
+      "viceroy"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 5,
+    "tidy": 2,
+    "notes": "White, fragrant flowers in March before the leaves. Tart plums in early summer for birds and jelly. Spreads by suckers into a thicket, so pull suckers or give it room. Pits and leaves are toxic to people."
+  },
+  {
+    "id": "aralia-spinosa",
+    "common": "Devil's walking stick",
+    "scientific": "Aralia spinosa",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 15,
+    "width_ft": 10,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [],
+    "winter_interest": [
+      "bold, spiny stems"
+    ],
+    "wildlife_value": 4,
+    "tidy": 2,
+    "notes": "Huge lacy flower clusters in midsummer, then purple-black berries that birds eat. The trunk and leaf stalks are very spiny. It suckers into a small colony, so plant it away from paths."
+  },
+  {
+    "id": "wisteria-frutescens",
+    "common": "American wisteria",
+    "scientific": "Wisteria frutescens",
+    "type": "vine",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 20,
+    "width_ft": 10,
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "silver-spotted skipper"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 2,
+    "notes": "The native alternative to invasive Asian wisteria, with shorter, tighter flower clusters that open after the leaves. Still vigorous, so give it a strong trellis and prune it. 'Amethyst Falls' is a popular, well-behaved cultivar."
+  },
+  {
+    "id": "mimosa-strigillosa",
+    "common": "Sunshine mimosa",
+    "scientific": "Mimosa strigillosa",
+    "type": "groundcover",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 1,
+    "width_ft": 5,
+    "bloom_months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 3,
+    "notes": "A creeping, ferny groundcover with pink powderpuff flowers, native to Georgia's coastal plain. Leaves fold when touched. It is at the cold edge of its range in Atlanta, so it may die back or fail after hard winters. Best in a sunny, well-drained spot."
+  },
+  {
+    "id": "phlox-paniculata",
+    "common": "Garden phlox",
+    "scientific": "Phlox paniculata",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 3,
+    "width_ft": 3,
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "butterflies",
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Fragrant pink to white flower clusters in summer. Native at the southern edge of its range in Georgia. Prone to powdery mildew, so give it airflow, avoid overhead watering, and pick mildew-resistant selections. Needs moist, rich soil."
+  },
+  {
+    "id": "sisyrinchium-angustifolium",
+    "common": "Blue-eyed grass",
+    "scientific": "Sisyrinchium angustifolium",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 1.5,
+    "width_ft": 1,
+    "bloom_months": [
+      4,
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "A small iris relative with grassy leaves and tiny blue stars that open in the morning. Good at the front of a bed or in a meadow. Self-seeds lightly."
+  },
+  {
+    "id": "ilex-decidua",
+    "common": "Possum haw",
+    "scientific": "Ilex decidua",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 15,
+    "width_ft": 12,
+    "bloom_months": [
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [],
+    "winter_interest": [
+      "red berries",
+      "gray bark"
+    ],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "A deciduous holly that drops its leaves in fall and leaves bright orange-red berries on bare branches, a favorite of birds. Needs a male nearby for the female to fruit. Tolerates wet soil and also some dry spells. Can sucker."
+  },
+  {
+    "id": "aronia-arbutifolia",
+    "common": "Red chokeberry",
+    "scientific": "Aronia arbutifolia",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 8,
+    "width_ft": 4,
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [],
+    "winter_interest": [
+      "red berries",
+      "peeling bark"
+    ],
+    "wildlife_value": 4,
+    "tidy": 2,
+    "notes": "White spring flowers, red fall color, and bright red berries that last into winter. Suckers into a colony, so remove suckers if you want one clump. Handles wet soil and rain gardens. The berries are very astringent raw."
+  },
+  {
+    "id": "aronia-melanocarpa",
+    "common": "Black chokeberry",
+    "scientific": "Aronia melanocarpa",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average",
+      "wet"
+    ],
+    "height_ft": 6,
+    "width_ft": 5,
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 2,
+    "notes": "A close relative of red chokeberry with black berries and a more compact look. Handles dry to wet soil. Spreads by suckers. Birds eat the berries after other fruit is gone."
+  },
+  {
+    "id": "vaccinium-corymbosum",
+    "common": "Highbush blueberry",
+    "scientific": "Vaccinium corymbosum",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 8,
+    "width_ft": 6,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [
+      "many moth caterpillars"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 5,
+    "tidy": 4,
+    "notes": "Bell-shaped white flowers in spring, edible blueberries in summer, and red fall color. Needs acidic soil, so amend Atlanta clay or plant it in a raised bed. Plant two different selections for the best fruit."
+  },
+  {
+    "id": "hibiscus-moscheutos",
+    "common": "Swamp rose mallow",
+    "scientific": "Hibiscus moscheutos",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 5,
+    "width_ft": 4,
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "gray hairstreak"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Dinner-plate flowers up to 8 inches wide that each last one day. Loves wet soil and full sun. Dies to the ground in winter and returns late in spring. Japanese beetles like it."
+  },
+  {
+    "id": "hibiscus-coccineus",
+    "common": "Scarlet rose mallow",
+    "scientific": "Hibiscus coccineus",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 7,
+    "width_ft": 3,
+    "bloom_months": [
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "butterflies"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Tall stems with deep red star-shaped flowers hummingbirds visit. Native to wetlands, but it does fine in a regular bed if watered. Dies back in winter and is one of the last plants to wake up in spring."
+  },
+  {
+    "id": "rudbeckia-hirta",
+    "common": "Black-eyed Susan",
+    "scientific": "Rudbeckia hirta",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 2.5,
+    "width_ft": 1.5,
+    "bloom_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "silvery checkerspot"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Golden daisies from late spring into fall. Short-lived, but it reseeds. Goldfinches eat the seed heads, so leave them standing. Easy in poor soil and drought."
+  },
+  {
+    "id": "actaea-racemosa",
+    "common": "Black cohosh",
+    "scientific": "Actaea racemosa",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 5,
+    "width_ft": 3,
+    "bloom_months": [
+      6,
+      7,
+      8
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "spring azure",
+      "Appalachian azure"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "Tall wands of white flowers over lacy foliage in a shady garden. Slow to establish but long-lived. Needs rich, moist soil and shelter from wind. The flowers smell unpleasant up close."
+  },
+  {
+    "id": "sanguinaria-canadensis",
+    "common": "Bloodroot",
+    "scientific": "Sanguinaria canadensis",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 0.5,
+    "width_ft": 1,
+    "bloom_months": [
+      2,
+      3
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "One of the first woodland flowers up, with white blooms that last a day or two. Leaves fade by midsummer, so plant it among ferns or hostas that fill in. Ants spread the seeds. The orange sap can stain skin and is toxic."
+  },
+  {
+    "id": "geranium-maculatum",
+    "common": "Wild geranium",
+    "scientific": "Geranium maculatum",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 1.5,
+    "width_ft": 1.5,
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "Pink-lilac flowers in spring and neat, lobed leaves. Handles dry shade once established. Seed pods snap open to scatter seeds, so it slowly fills in."
+  },
+  {
+    "id": "symphyotrichum-cordifolium",
+    "common": "Blue wood aster",
+    "scientific": "Symphyotrichum cordifolium",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 3,
+    "width_ft": 2,
+    "bloom_months": [
+      9,
+      10
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies"
+    ],
+    "host_for": [
+      "pearl crescent"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "Clouds of small pale-blue daisies in fall, in shade where few plants bloom. Takes dry shade. Can flop, so cut it back in early summer for a sturdier plant."
+  },
+  {
+    "id": "rhus-glabra",
+    "common": "Smooth sumac",
+    "scientific": "Rhus glabra",
+    "type": "shrub",
+    "evergreen": false,
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 12,
+    "width_ft": 15,
+    "bloom_months": [
+      6,
+      7
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "red-banded hairstreak"
+    ],
+    "winter_interest": [
+      "red berry clusters"
+    ],
+    "wildlife_value": 5,
+    "tidy": 1,
+    "notes": "Bright red fall color and upright red berry clusters that last into winter and feed birds. Spreads fast by root suckers into a colony, so give it space or leave it for a wild corner. This is not poison sumac, which has white berries and grows in swamps."
+  },
+  {
+    "id": "yucca-filamentosa",
+    "common": "Beargrass",
+    "scientific": "Yucca filamentosa",
+    "type": "perennial",
+    "evergreen": true,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 3,
+    "width_ft": 4,
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "bees"
+    ],
+    "host_for": [
+      "yucca giant-skipper"
+    ],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "Also called Adam's needle. An evergreen rosette of stiff leaves with a tall spike of creamy white bells in early summer. Very drought tolerant and deer resistant. Leaf tips are sharp, so keep it away from paths. Not the same plant as Georgia beargrass (Nolina georgiana)."
+  },
+  {
+    "id": "sassafras-albidum",
+    "common": "Sassafras",
+    "scientific": "Sassafras albidum",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 40,
+    "width_ft": 25,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [
+      "spicebush swallowtail",
+      "palamedes swallowtail",
+      "promethea silkmoth"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 5,
+    "tidy": 3,
+    "notes": "Leaves come in three shapes, including a mitten, and turn orange, red and yellow in fall. Hosts several swallowtails. Spreads by suckers and is hard to transplant, so buy a young potted tree. Male and female flowers are on separate trees."
+  },
+  {
+    "id": "asimina-triloba",
+    "common": "Pawpaw",
+    "scientific": "Asimina triloba",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 20,
+    "width_ft": 15,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "zebra swallowtail"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "A small understory tree with maroon spring flowers and big tropical-looking leaves. Hosts the zebra swallowtail. Plant at least two unrelated trees for fruit. Flies and beetles pollinate it. It spreads by suckers into a small grove. Keep it watered while young."
+  },
+  {
+    "id": "amelanchier-arborea",
+    "common": "Downy serviceberry",
+    "scientific": "Amelanchier arborea",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 20,
+    "width_ft": 15,
+    "bloom_months": [
+      3
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [
+      "red-spotted purple",
+      "viceroy",
+      "striped hairstreak"
+    ],
+    "winter_interest": [
+      "smooth gray bark"
+    ],
+    "wildlife_value": 5,
+    "tidy": 4,
+    "notes": "One of the earliest trees to bloom, with clouds of white flowers in March. Berries ripen in June and birds strip them quickly. Orange-red fall color and smooth gray bark. A good small tree for under power lines."
+  },
+  {
+    "id": "vitis-rotundifolia",
+    "common": "Muscadine",
+    "scientific": "Vitis rotundifolia",
+    "type": "vine",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 40,
+    "width_ft": 15,
+    "bloom_months": [
+      5
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [
+      "pandorus sphinx"
+    ],
+    "winter_interest": [
+      "shaggy bark"
+    ],
+    "wildlife_value": 5,
+    "tidy": 2,
+    "notes": "Native grape with tough, shiny leaves and thick-skinned fruit in late summer. Very vigorous, so it needs a strong trellis or fence and yearly pruning. Wild vines are male or female, so choose a self-fertile selection if you want fruit."
+  },
+  {
+    "id": "prunus-americana",
+    "common": "American plum",
+    "scientific": "Prunus americana",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 20,
+    "width_ft": 20,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "bees",
+      "butterflies",
+      "birds"
+    ],
+    "host_for": [
+      "eastern tiger swallowtail",
+      "coral hairstreak",
+      "viceroy"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 5,
+    "tidy": 2,
+    "notes": "White flowers in March and April before the leaves, followed by red-yellow plums in July and August. Has thorny branches and suckers into thickets, so prune suckers if you want a single tree. Drought tolerant."
+  },
+  {
+    "id": "magnolia-macrophylla",
+    "common": "Bigleaf magnolia",
+    "scientific": "Magnolia macrophylla",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full",
+      "part"
+    ],
+    "moisture": [
+      "average"
+    ],
+    "height_ft": 35,
+    "width_ft": 35,
+    "bloom_months": [
+      5,
+      6
+    ],
+    "wildlife": [
+      "bees",
+      "birds"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 3,
+    "tidy": 2,
+    "notes": "Leaves up to 3 feet long and creamy flowers up to a foot wide, the largest of any native tree. Plant it in a sheltered spot, since wind shreds the leaves. Slow to grow, may take 12 years to bloom, and drops lots of big leaves in fall. Rare in the wild."
+  },
+  {
+    "id": "quercus-georgiana",
+    "common": "Georgia oak",
+    "scientific": "Quercus georgiana",
+    "type": "tree",
+    "evergreen": false,
+    "sun": [
+      "full"
+    ],
+    "moisture": [
+      "dry",
+      "average"
+    ],
+    "height_ft": 35,
+    "width_ft": 25,
+    "bloom_months": [
+      3,
+      4
+    ],
+    "wildlife": [
+      "birds"
+    ],
+    "host_for": [
+      "imperial moth",
+      "hairstreaks",
+      "duskywings"
+    ],
+    "winter_interest": [],
+    "wildlife_value": 5,
+    "tidy": 3,
+    "notes": "Also called Stone Mountain oak. A rare native from granite outcrops near Atlanta, with red fall color. Needs very well-drained soil and full sun. Plant it near another oak for pollination, and buy nursery-grown trees only. Do not collect from the wild."
+  },
+  {
+    "id": "impatiens-capensis",
+    "common": "Jewelweed",
+    "scientific": "Impatiens capensis",
+    "type": "perennial",
+    "evergreen": false,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 4,
+    "width_ft": 2,
+    "bloom_months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "wildlife": [
+      "hummingbirds",
+      "bees"
+    ],
+    "host_for": [],
+    "winter_interest": [],
+    "wildlife_value": 4,
+    "tidy": 3,
+    "notes": "An annual with orange spotted flowers that hummingbirds visit. Seed pods burst open when touched. It reseeds every year in wet, shady spots, so you only have to plant it once. Can crowd out smaller plants."
+  },
+  {
+    "id": "carex-cherokeensis",
+    "common": "Cherokee sedge",
+    "scientific": "Carex cherokeensis",
+    "type": "grass",
+    "evergreen": true,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 1.5,
+    "width_ft": 2,
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [],
+    "host_for": [
+      "sedge-feeding skippers and satyrs"
+    ],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
+    "wildlife_value": 3,
+    "tidy": 5,
+    "notes": "A mounding, evergreen sedge that makes a good shade groundcover. Handles part shade to shade and average to wet soil. Flowers are small and easy to miss. Tidy and low maintenance."
+  },
+  {
+    "id": "carex-blanda",
+    "common": "Common woodland sedge",
+    "scientific": "Carex blanda",
+    "type": "grass",
+    "evergreen": true,
+    "sun": [
+      "part",
+      "shade"
+    ],
+    "moisture": [
+      "average",
+      "wet"
+    ],
+    "height_ft": 1.5,
+    "width_ft": 1.5,
+    "bloom_months": [
+      4,
+      5
+    ],
+    "wildlife": [],
+    "host_for": [
+      "sedge-feeding skippers and satyrs"
+    ],
+    "winter_interest": [
+      "evergreen foliage"
+    ],
+    "wildlife_value": 3,
+    "tidy": 4,
+    "notes": "A tough, semi-evergreen woodland sedge that fills in under trees and handles clay and wet spots. It self-seeds gently. Good as a native lawn alternative in shade."
   }
 ]
